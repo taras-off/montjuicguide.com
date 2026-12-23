@@ -8,13 +8,13 @@ primary_keyword: "montjuic castle tickets"
 
 # Montjuïc Castle Tickets, Cable Car Prices and Opening Hours
 
-**Quick answer:** Montjuïc Castle tickets cost €12 (€8 reduced, under 16 free). Entry is free on Sundays from 15:00 and on the first Sunday of the month. The castle opens daily at 10:00 and closes at 20:00, or 18:00 from November to February. The cable car is separate: €17.10 return online. The ticket covers entry, and our [audio guide](#audio) covers the story (€9.99, 23 stops).
+**Quick answer:** Montjuïc Castle tickets cost €12 (€8 reduced, under 16 free). Entry is free on Sundays from 15:00 and on the first Sunday of the month. It opens daily 10:00–20:00, until 18:00 from November to February. The cable car is separate: €17.10 return online. For the story, there is our [audio guide](#audio), €9.99.
 
 The cable car lands in front of the castle, so many people assume one ticket covers both. It does not. They have different owners, different counters and different closing times, and you can easily visit one without the other.
 
 Montjuïc has one more trap: a second cable car, from the beach, with its own prices. Those rise on 1 January 2027.
 
-This page puts every Montjuïc price in one place, so you can decide what to book tonight and what to leave for the day itself. It is for people who want to see the castle without paying for things they won't use. We took the figures from the official sites in December 2026 and link to them. At the end you will find three sample budgets, from zero to a full day with a museum.
+This page puts every Montjuïc price in one place, so you can decide what to book tonight and what to leave for the day itself. It is for people who want to see the castle and the view over the port without paying for things they won't use. We took the figures from the official sites in December 2026 and link to them. Prices for children and reduced fares are here too. At the end you will find three sample budgets, from zero to a full day with a museum.
 
 ---
 
@@ -83,12 +83,12 @@ You can buy the return on the official site or compare [Montjuïc cable car tick
 
 The red cabins that cross the harbour belong to the Port Cable Car (Teleférico del Puerto). It runs from the Sant Sebastià tower by the beach to Miramar, halfway up the hill.
 
-| Ticket | Until 31 December 2026 | From 1 January 2027 |
-|---|---|---|
-| **One way** | €12.50 | €14.50 |
-| **Return** | €20 | €23 |
+| Ticket | From 1 January 2027 |
+|---|---|
+| **One way** | €14.50 |
+| **Return** | €23 |
 
-*Source: [Port Cable Car](https://www.telefericodebarcelona.com/en/barcelona-cable-car/). The middle tower, Jaume I, is closed.*
+*Source: [Port Cable Car](https://www.telefericodebarcelona.com/en/barcelona-cable-car/). Until 31 December 2026 the fares are €12.50 and €20. The middle tower, Jaume I, is closed.*
 
 It does not take you to the castle. From Miramar you walk about ten minutes to the funicular and the other cable car. The lift in the tower is small, for about seven people, so the queue moves slowly. Travellers advise booking online or coming at opening time. One of them paid for a return and never used the second half, because she walked down the other side of the hill.
 
@@ -122,7 +122,7 @@ For a first visit, [Poble Espanyol tickets](https://www.tiqets.com/en/poble-espa
 - The Historic Botanical Garden behind the Museu Nacional. Don't confuse it with the big one, which charges.
 - The roof of Las Arenas, if you use the escalators inside.
 
-Our [audio walk](#audio) links most of these places, so you can spend the morning on the hill without buying a single entry ticket.
+You can spend a whole morning going from one of these places to the next without buying a single entry ticket.
 
 ---
 
@@ -136,6 +136,16 @@ Our [audio walk](#audio) links most of these places, so you can spend the mornin
 | **Museu Nacional on a free Saturday** | Yes, free entry needs an online reservation |
 | **Miró** | Saves €1 and a short queue |
 | **Audio guide** | No. Buy it any time and download it on Wi-Fi |
+
+---
+
+## If you are short of time: one ticket only
+
+| You have | Buy | Leave out |
+|---|---|---|
+| **One hour at the top** | The castle | The cable car: bus 150 stops at the gate |
+| **Tired legs** | The cable car return | The castle: the outer walls are free |
+| **A wet afternoon** | The Museu Nacional | Everything outdoors |
 
 ---
 

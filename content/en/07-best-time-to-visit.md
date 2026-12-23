@@ -8,13 +8,13 @@ primary_keyword: "best time to visit montjuic"
 
 # Best Time to Visit Montjuïc: Hour, Day and Month
 
-**Quick answer:** The best time to visit Montjuïc is from April to early June or from mid-September to October, either at opening time (10:00) or in the last three hours of daylight. In winter come from Thursday to Saturday, when the fountain plays at 20:00. Avoid summer afternoons. With our [audio guide](#audio) you can start at any hour, even before the ticket offices open.
+**Quick answer:** The best time to visit Montjuïc is April to early June or mid-September to October, at opening time (10:00) or in the last three hours of daylight. In winter come from Thursday to Saturday, when the fountain plays at 20:00. Avoid summer afternoons. Our [audio guide](#audio) works at any hour.
 
 Two people can come here on the same day and describe two different hills. One stood in a crowd on the palace steps in the July heat. The other stood alone at Mirador de l'Alcalde and watched the sun come up out of the sea.
 
 The park is always open, and only the buildings keep hours. That is why timing decides so much here.
 
-This page helps you to pick the hour, the day of the week and the month, in that order of importance. It also covers the fountain, the free days, the festivals of 2027 and the things that close in winter. The hours come from official sites and were checked in December 2026. The notes on crowds are from people who described their own visits, so treat them as experience, not as statistics.
+This page helps you to pick the hour, the day of the week and the month, in that order of importance. It also covers the fountain, the free days, the festivals of 2027 and the things that close in winter. The hours come from official sites and were checked in December 2026. The notes on crowds are from people who described their own visits, so treat them as experience, not as statistics. If your dates are fixed, start with the hours: they matter more than the season.
 
 ---
 
@@ -23,7 +23,7 @@ This page helps you to pick the hour, the day of the week and the month, in that
 | Time | What it is like | Good for |
 |---|---|---|
 | **Sunrise** | Almost nobody. The sun rises from the sea | Mirador de l'Alcalde |
-| **8:00–10:00** | Joggers and dogs. Museums closed | The gardens, the first part of the walk |
+| **8:00–10:00** | Quiet paths. Museums closed | The gardens, the first part of the walk |
 | **10:00–12:00** | The castle and the museums open, groups arrive | The castle first |
 | **12:00–16:00** | The hottest and busiest part of the day | A museum, lunch |
 | **16:00 to sunset** | Softer light, fewer groups at the top | The castle, then the palace terrace |
@@ -104,6 +104,16 @@ If you want both free places on one weekend, take the Museu Nacional on Saturday
 
 ---
 
+## If you are short of time
+
+| You have | Come | Do |
+|---|---|---|
+| **One free morning** | At 9:00 | The cactus garden, then the castle at 10:00 |
+| **One free evening** | An hour before sunset | The palace terrace, then the fountain on show nights |
+| **One rainy afternoon** | At 15:00 | The Museu Nacional, free on Saturdays with a booking |
+
+---
+
 ## Festivals and events in 2027
 
 | When | What | What it means for you |
@@ -153,6 +163,7 @@ The Museu Nacional is open until 18:00 from October to April and until 20:00 fro
 - **On a free Sunday you don't have to be at the castle at 15:00.** From March to October it is open until 20:00.
 - **Take a jacket for the evening.** The stone steps are cold, even in May.
 - **Check the sports and concert calendar** for the Olympic venues.
+- **On La Mercè and New Year's Eve be there early.** Visitors describe the whole avenue full before the first note, and the metro packed after the last.
 - **For sunrise, take a taxi up.** Bus 150 and the funicular start later.
 - **Book the free Saturday at the Museu Nacional a few days ahead.**
 - **If the first fountain show is too full, wait for the next one.** There is more than one in an evening.

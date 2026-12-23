@@ -8,13 +8,13 @@ primary_keyword: "how to visit montjuic"
 
 # How to Visit Montjuïc: Order, Queues and Three Ready Plans
 
-**Quick answer:** Start at Plaça d'Espanya, climb to the Museu Nacional and work your way up to the castle, then walk down past Mirador de l'Alcalde. Allow two hours for the highlights, four for the walk and eight with a museum and the fountain. The easy alternative is bus 150 straight to the castle and everything downhill. Our [audio guide](#audio) follows the first direction.
+**Quick answer:** Start at Plaça d'Espanya, climb to the Museu Nacional, go on to the castle and walk down past Mirador de l'Alcalde. Allow two hours for the highlights, four for the walk, eight with a museum. The easy way is bus 150 to the castle, then downhill. Our [audio guide](#audio) goes up.
 
 One traveller took the cable car from the beach to the middle of the hill, went up to the castle and came down again. Only then did she discover that the garden she wanted was next to the station where she had begun.
 
 The hill is not big, but it has levels, and the sights sit on all of them. Once you know which level each one is on, the day plans itself.
 
-This page is for those who have decided to come and now want to know how to visit Montjuïc in a sensible order. You will get a picture of the hill, three plans with real times, the places where queues form and the things that you can leave out without regret. The remarks about waiting, heat and closed stairs come from travellers' own accounts.
+This page is for those who have decided to come and now want to know how to visit Montjuïc in a sensible order. You will get a picture of the hill, three plans with real times, the places where queues form and the things that you can leave out without regret. The remarks about waiting, heat and closed stairs come from travellers' own accounts. Hours and prices were checked in December 2026 on the websites of the [castle](https://ajuntament.barcelona.cat/castelldemontjuic/en/visit/planning-your-visit), the [Miró](https://www.fmirobcn.org/en/) and the [Museu Nacional](https://www.museunacional.cat/en).
 
 ---
 
@@ -29,7 +29,9 @@ This page is for those who have decided to come and now want to know how to visi
 
 Going up from level 1 to level 4 is the natural story: the exhibition, the Games, the gardens, the fortress. Going down is easier on the knees. Both work. What does not work is starting in the middle.
 
-You can open the points on a real map here: [Plaça d'Espanya to Montjuïc Castle on Google Maps](https://www.google.com/maps/dir/?api=1&origin=Pla%C3%A7a+d%27Espanya+Barcelona&destination=Castell+de+Montju%C3%AFc&travelmode=walking).
+<!--MAP-->
+
+The map shows places, not a route. For directions, open [Plaça d'Espanya to Montjuïc Castle on Google Maps](https://www.google.com/maps/dir/?api=1&origin=Pla%C3%A7a+d%27Espanya+Barcelona&destination=Castell+de+Montju%C3%AFc&travelmode=walking).
 
 ---
 
@@ -51,7 +53,7 @@ You don't need any entry ticket for this. If you arrive in the evening, turn it 
 
 ## Plan for 4–5 hours: the walk
 
-This is the length of our [Montjuïc audio walk](#audio) with a visit to the castle at the end.
+This is about the length of our audio walk with a visit to the castle at the end.
 
 | Time | What to do |
 |---|---|
@@ -109,6 +111,19 @@ One traveller who had planned to ride both cable cars saw a huge line for the se
 
 What not to skip: the terrace of the palace, Mirador de l'Alcalde and at least one garden.
 
+### What may be closed on your day
+
+| When | Closed |
+|---|---|
+| **Monday** | The Museu Nacional and the Miró, except on some holidays |
+| **Sunday after 15:00** | The Museu Nacional |
+| **Weekdays** | The Joan Maragall gardens. Visitors report that they open only on weekend and holiday mornings |
+| **After 17:00 in winter** | The Historic Botanical Garden |
+| **After 18:00, November to February** | The castle and the Montjuïc Cable Car |
+| **25 December and 1 January** | The castle and the Museu Nacional |
+
+Don't come for the last half hour either. One visitor reached the castle and the big Botanical Garden half an hour before closing time in July and turned back: it made no sense to pay for ten minutes.
+
 ---
 
 ## Food, water and toilets
@@ -118,6 +133,7 @@ The hill has fewer cafés than you expect, and the ones with a view charge for i
 - **At the foot.** Las Arenas has a supermarket below and restaurants on the roof. After a summer storm, one couple found beer there at €4.50–5.50 and patatas bravas at €6.50, which is fair for the location.
 - **In the middle.** The Miró has a café with a garden terrace. Near Miramar there are terraces with sea views.
 - **At the outdoor pools.** The Salts bar has a view over the whole city. On a Sunday evening the queue for a drink is long, so go on a weekday. It is about five minutes on foot from the Miramar hotel.
+- **At Poble Espanyol.** One visitor praised the *arroz negro* and the *fideuà* at Casa Massana, a family restaurant inside the village. Come for dinner, not for late shopping: after 21:00 most of the shops were shut.
 - **At the top.** The castle courtyard has a café. On a hot day everyone there is eating ice cream.
 - **After the walk.** Carrer de Blai in Poble-sec is a street of small bars with *pintxos*. You pay by the number of sticks left on your plate.
 
@@ -136,6 +152,7 @@ Refill your bottle whenever you see a fountain. There is one by the entrance to 
 - **On hot days use the shady slope.** Laribal and the Teatre Grec have trees. The esplanade has none to speak of.
 - **Don't touch the cacti.** It sounds obvious, until a child does it.
 - **Keep the fountain for the end.** It is five minutes from the metro.
+- **Think twice about the football shirts by the fountain.** One traveller was asked €25 for a copy with a printed-on badge.
 
 ---
 

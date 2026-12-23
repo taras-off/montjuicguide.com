@@ -35,7 +35,7 @@ This Montjuïc guide is for people who plan their own trips. It tells you what i
 | **Best way up** | Bus 150 from Plaça d'Espanya, or the funicular from Paral·lel metro |
 | **Our audio guide** | €9.99, 23 stops, about 1 hour of audio, offline, 6 languages |
 
-*Checked in December 2026 against the official websites of Montjuïc Castle, the Montjuïc Cable Car, the Port Cable Car, the Fundació Joan Miró, the Museu Nacional d'Art de Catalunya and Barcelona City Council. Prices change in January, so check before you go.*
+*Checked in December 2026 against the official websites of [Montjuïc Castle](https://ajuntament.barcelona.cat/castelldemontjuic/en/visit/planning-your-visit), the [Montjuïc Cable Car](https://www.telefericdemontjuic.cat/en/teleferic-fares-and-prices), the [Port Cable Car](https://www.telefericodebarcelona.com/en/barcelona-cable-car/), the [Fundació Joan Miró](https://www.fmirobcn.org/en/), the [Museu Nacional d'Art de Catalunya](https://www.museunacional.cat/en) and [Barcelona City Council](https://www.barcelona.cat/en/what-to-do-in-bcn/magic-fountain/magic-fountains-show-times). Prices change in January, so check before you go.*
 
 ---
 
@@ -59,7 +59,7 @@ The hill has more sights than one day can hold. These are the main ones. Our pag
 |---|---|---|
 | **Venetian Towers** | Two brick towers, the gateway of the 1929 Exhibition | Free |
 | **Magic Fountain** | Water, light and music in the evening | Free |
-| **Museu Nacional (MNAC)** | Catalan art in a palace, with the best free terrace in front | €12, terrace free |
+| **Museu Nacional (MNAC)** | Catalan art in a palace, with a free viewing terrace in front | €12, terrace free |
 | **Mies van der Rohe Pavilion** | A small masterpiece of modern architecture | €9 |
 | **Poble Espanyol** | 117 buildings copied from all over Spain | from €14.40 |
 | **Olympic Ring** | The stadium, Calatrava's tower, the esplanade | Free outside |
@@ -75,7 +75,7 @@ If you have two hours only, walk from Plaça d'Espanya to the terrace of the Mus
 
 ## Tickets: what you pay for and what you don't
 
-There is no "Montjuïc ticket". Each place sells its own, and the best views cost nothing.
+There is no "Montjuïc ticket". Each place sells its own, and the main viewpoints cost nothing.
 
 | What | Adult price | Notes |
 |---|---|---|
@@ -89,7 +89,7 @@ There is no "Montjuïc ticket". Each place sells its own, and the best views cos
 
 The cable car is the ticket worth buying ahead: you save 10% and skip one of the two queues. The castle sells online only through its own website, so be careful with resellers.
 
-None of these tickets comes with much explanation of the hill itself. That is the gap our [audio guide](#audio) fills: who the four columns annoyed, why the pavilion had to be built twice, and what the fortress did to the city below. Every price is on our page about [Montjuïc Castle tickets and the cable car](/montjuic-castle-tickets-opening-hours/).
+Every price is on our page about [Montjuïc Castle tickets and the cable car](/montjuic-castle-tickets-opening-hours/).
 
 ---
 
@@ -110,6 +110,12 @@ The walk itself takes about two and a half hours with our audio guide if you don
 | **Travelling with children** | Half a day | The cable car, the castle, the slides at Poble Espanyol |
 | **Someone who hates crowds** | An early morning | Mirador de l'Alcalde at sunrise |
 | **Here on a rainy day** | 3 hours | The Museu Nacional or CaixaForum |
+
+### If you are short of time
+
+- **One hour:** Plaça d'Espanya, the fountain and the terrace of the Museu Nacional. Then back to the metro.
+- **Two hours:** the same terrace, bus 150 to the castle and a walk along its outer walls.
+- **One evening:** the terrace at sunset and, on show nights, the fountain.
 
 ---
 

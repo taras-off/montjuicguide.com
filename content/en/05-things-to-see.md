@@ -8,7 +8,7 @@ primary_keyword: "things to see on montjuic"
 
 # Things to See on Montjuïc: 14 Places and What to Look For
 
-**Quick answer:** The main things to see on Montjuïc are the Magic Fountain, the terrace of the Museu Nacional, the Olympic Ring, the Fundació Joan Miró, Mirador de l'Alcalde and the castle. Ten of the 14 places below cost nothing from the outside. Allow half a day for the whole list and add a museum if you have a full day. Our [audio guide](#audio) tells the longer stories on the spot.
+**Quick answer:** The main things to see on Montjuïc are the Magic Fountain, the terrace of the Museu Nacional, the Olympic Ring, the Fundació Joan Miró, Mirador de l'Alcalde and the castle. Ten of the 14 places below are free from the outside. Allow half a day, or a full day with a museum. Our [audio guide](#audio) tells the longer stories.
 
 In 1929 this hill was a film set of a country. There were palaces with nothing behind the front, a village glued together from a hundred towns, a pavilion with nothing in it at all. Most of it was meant to be gone by the following year.
 
@@ -36,6 +36,8 @@ This page is for people who want to know what they are looking at. For each plac
 | **Mirador de l'Alcalde** | Top | Free | 15 min |
 | **Montjuïc Castle** | Top | €12 | 1–2 h |
 | **Montjuïc Cemetery** | Sea side | Free | 1 h |
+
+*Prices from the websites of the [castle](https://ajuntament.barcelona.cat/castelldemontjuic/en/visit/planning-your-visit), the [Miró](https://www.fmirobcn.org/en/) and the [Museu Nacional](https://www.museunacional.cat/en), December 2026. Poble Espanyol and the Mies Pavilion: ticket partners and city listings.*
 
 ---
 
@@ -125,7 +127,7 @@ Miró gave the city this museum, and his friend Josep Lluís Sert designed the b
 
 This is the shady side of the hill, with stairs, water channels, roses and very few people. The open-air theatre next to it looks ancient. It was built in 1929 in an abandoned quarry, and the rock face is the back wall of the stage. In summer it is the main venue of the Grec festival.
 
-**Look for:** the horned stone head that spits water from a niche under the ivy. There is a story behind that smile, and you will hear it on the [audio walk](#audio).
+**Look for:** the horned stone head that spits water from a niche under the ivy. There is a story behind that smile, and we keep it for the audio walk.
 
 ---
 
@@ -135,7 +137,7 @@ The Costa i Llobera gardens hang on the warm slope above the port, below Miramar
 
 It is warm here even when the city needs a jacket. Some paths are closed, and the garden goes further down than it seems from the gate.
 
-**Look for:** the tall cacti against the cranes of the port. No other garden in Barcelona has that view.
+**Look for:** the tall cacti against the cranes of the port.
 
 ---
 
@@ -185,11 +187,21 @@ It is a detour. Take a bus or a taxi, and check the way back before you go in.
 
 | Order | Place | Why |
 |---|---|---|
-| **1** | Terrace of the Museu Nacional | The best free view of the city side |
+| **1** | Terrace of the Museu Nacional | A free view of the whole city side |
 | **2** | Olympic esplanade | Space, and a tower like no other |
-| **3** | Mirador de l'Alcalde | The best free view of the sea side |
+| **3** | Mirador de l'Alcalde | A free view of the port and the sea |
 | **4** | Outside walls of the castle | The scale of the fort without the ticket |
 | **5** | Magic Fountain | The end of the day, close to the metro |
+
+### What is closed and when
+
+| Place | Closed |
+|---|---|
+| **Museu Nacional** | Mondays and Sunday afternoons. The rooftop is closed for works |
+| **Fundació Joan Miró** | Mondays, except on some holidays |
+| **Montjuïc Castle** | From 18:00 in winter, on 25 December and 1 January |
+| **Magic Fountain** | No regular shows from Sunday to Wednesday in winter |
+| **Olympic Stadium** | On match and concert days |
 
 ---
 

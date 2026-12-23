@@ -14,7 +14,7 @@ There is no "Montjuïc" metro station, and that is where the trouble begins. Map
 
 So first decide where on Montjuïc you want to be, and then choose the transport. The other way round you will walk a lot.
 
-This page is for visitors without a car and with an ordinary transport card. It shows how to get to Montjuïc from the centre, the beach, the airport and the cruise terminals, what each way costs in 2027 and what can go wrong. You will also find the answer to the question that confuses everybody: which of the two cable cars is which. Prices were checked in December 2026.
+This page is for visitors without a car and with an ordinary transport card. It shows how to get to Montjuïc from the centre, the beach, the airport and the cruise terminals, what each way costs in 2027 and what can go wrong. You will also find the answer to the question that confuses everybody: which of the two cable cars is which. The remarks about queues and broken escalators come from travellers who told their own story, and the hours from the companies that run the lines. Prices were checked in December 2026.
 
 ---
 
@@ -50,7 +50,7 @@ The Montjuïc Funicular leaves from inside Paral·lel metro station, on lines L2
 | **Monday to Friday** | 7:30–20:00 |
 | **Weekends and public holidays** | 9:00–20:00 |
 
-It runs later in the warm season. It was closed for major works from October 2025 to April 2026, and from time to time it closes for maintenance. A replacement bus runs then. Check [TMB](https://www.tmb.cat/en/home) before you go.
+It runs later in the warm season. From time to time it closes for maintenance, and a replacement bus runs. Check [TMB](https://www.tmb.cat/en/home) before you go.
 
 ---
 
@@ -74,26 +74,28 @@ The Port Cable Car has the more dramatic ride, over the harbour. If you choose i
 
 ## On foot from Plaça d'Espanya
 
-This is the most beautiful approach, and our [audio guide](#audio) uses it. You walk up the avenue between the towers, pass the fountain and climb to the palace with the city opening up behind you.
+This is the approach with the views, and our audio guide uses it. You walk up the avenue between the towers, pass the fountain and climb to the palace with the city opening up behind you.
 
 - **To the fountain:** 5 minutes, flat.
 - **To the Museu Nacional:** about 15 minutes, with outdoor escalators next to the stairs.
 - **To the Olympic Ring:** about 10 more minutes, easy.
 - **To the castle:** a real climb. Plan an hour and a half from the square with stops.
 
-The escalators are a lottery. Visitors in different years found a section closed for repair and climbed the stairs in the heat.
+The escalators are a lottery. Visitors in different years found a section closed for repair and climbed the stairs in the heat. Another, on the way to a concert, was pleased to find them running all the way up: on earlier trips it had been stairs only.
 
 ---
 
 ## Prices of public transport in 2027
 
-| Ticket, zone 1 | From 1 January 2027 | In 2026 |
+| Ticket, zone 1 | From 1 January 2027 | Airport metro |
 |---|---|---|
-| **Single ticket** | €3.00 | €2.90 |
-| **T-casual, 10 journeys, one person** | €13.60 | €13.00 |
-| **T-dia, one day** | €12.60 | €12.00 |
+| **Single ticket** | €3.00 | Not valid |
+| **T-casual, 10 journeys, one person** | €13.60 | Not valid |
+| **T-dia, one day** | €12.60 | Valid |
 
 With the T-casual, a change between metro, funicular and bus within 75 minutes counts as one journey. The single ticket is valid for one journey without changes to the bus.
+
+**Watch out at the airport.** The T-casual and the single ticket are not accepted at the metro stations Aeroport T1 and T2. There you need the airport ticket, which cost €5.90 in 2026. [TMB lists what is valid where](https://www.tmb.cat/en/barcelona-fares-metro-bus).
 
 For two people the T-casual does not work, because it is personal. Each of you needs one, or single tickets.
 
@@ -103,7 +105,7 @@ For two people the T-casual does not work, because it is personal. Each of you n
 
 | From | How | Good to know |
 |---|---|---|
-| **Airport** | Aerobús to Plaça d'Espanya, or metro L9 Sud with a change | The bus stops right by the hill. With hand luggage the metro costs less |
+| **Airport** | Aerobús to Plaça d'Espanya, or metro L9 Sud with a change | The bus stops right by the hill. The metro needs an airport ticket |
 | **Cruise terminals** | Taxi, or the port bus to Columbus and then L3 | The hill is just above you, but the road is long and has no shade |
 | **Sants station** | L3 to Espanya, two stops | Ten minutes in all |
 | **Plaça de Catalunya** | L1 or L3 to Espanya, L3 to Paral·lel, or bus 55 | Bus 55 goes up to the middle of the hill |
@@ -117,6 +119,25 @@ For two people the T-casual does not work, because it is personal. Each of you n
 - **Car.** There is a large public car park near the castle, with the entrance in Carrer dels Tarongers. The Miró has no parking. On event days roads are closed.
 - **Taxi.** Useful for sunrise and for people who can't walk uphill. To go down, order one in an app. Taxis don't often pass the castle.
 - **Bicycle.** The castle has bicycle parking. The climb is serious, so an electric bike is a good idea.
+
+---
+
+## If you are short of time
+
+| You have | Way up | Way down |
+|---|---|---|
+| **One hour** | On foot to the palace terrace | The same way |
+| **Two hours** | Bus 150 to the castle | On foot to the funicular |
+| **Half a day** | On foot from Plaça d'Espanya | Bus 150 or the funicular |
+
+### When it doesn't run
+
+| Transport | Not running |
+|---|---|
+| **Funicular in winter** | After 20:00, and before 9:00 at weekends |
+| **Montjuïc Cable Car** | After 18:00 from November to February, and in strong wind |
+| **Port Cable Car in winter** | After 17:30, and in strong wind |
+| **Roads near the stadium** | Closed to cars on event days |
 
 ---
 
@@ -135,13 +156,14 @@ Going down on foot is shorter than it looks. In winter remember that the funicul
 
 ## Practical tips
 
-- **Buy the T-casual at the airport or at your first metro station.** You will use it here two or three times.
+- **Buy the T-casual at your first metro station in the city.** It does not work at the airport metro stations.
 - **Validate at every change.** The system knows that it is the same journey.
 - **Choose the stop, not the line.** Bus 150 goes round in a loop, so look at the direction.
 - **Follow the "FM" signs at Paral·lel.** You change to the funicular without leaving the station.
 - **Going to the castle with a pushchair?** Take bus 150, not the cable car with the stairs around it.
 - **Keep some time for the walk between the cable cars.** Avinguda de Miramar has a fine view.
 - **Watch your bag in the metro at Espanya and Paral·lel.** Both are busy stations.
+- **After an evening concert, walk down slowly.** The city lights open up below you, and the metro platforms are hot and crowded anyway.
 - **In strong wind go straight to the bus.** The cabins may be standing still.
 
 ---

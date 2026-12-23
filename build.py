@@ -54,12 +54,12 @@ IMG = {k: _img(v + '.webp') for k, v in {
  'mies': 'mies-pavilion', 'cable': 'cable-car', 'grec': 'teatre-grec', 'devil': 'satan-fountain', 'sculpt': 'sculpture-garden', 'tapas': 'tapas'}.items()}
 PLACE = {
  '':  [(2, 'terrace'), (4, 'castle'), (6, 'fountain'), (10, 'espanya')],   # pillar: why, tickets, when, where to stay
- 'montjuic-self-guided-walking-tour': [(2, 'columns'), (4, 'towers'), (5, 'sculpt')],
+ 'montjuic-self-guided-walking-tour': [(2, 'columns'), (5, 'towers'), (6, 'sculpt')],
  'montjuic-castle-tickets-opening-hours': [(1, 'castle'), (3, 'cable'), (6, 'rainbow')],
  'how-to-visit-montjuic': [(1, 'terrace'), (3, 'palms'), (7, 'tapas')],
  'things-to-see-on-montjuic': [],
  'montjuic-guided-vs-self-guided-tour': [(2, 'ramparts'), (4, 'traveller')],
- 'best-time-to-visit-montjuic': [(2, 'sunset'), (3, 'fountain'), (6, 'grec')],
+ 'best-time-to-visit-montjuic': [(2, 'sunset'), (3, 'fountain'), (7, 'grec')],
  'how-to-get-to-montjuic': [(4, 'cable'), (5, 'palace')],
 }
 SEE_SLUG = 'things-to-see-on-montjuic'
@@ -115,6 +115,31 @@ def fig_html(key, lang):
     fn, w, hh = IMG[key]
     cls = ' class="tall"' if hh > w else ''
     return f'<figure{cls}><img src="/img/{fn}" width="{w}" height="{hh}" loading="lazy" decoding="async" alt="{ALT[lang][key]}"></figure>\n'
+
+# ---------------------------------------------------------------- map of the hill (places only, never the guide's route)
+# Coordinates: OpenStreetMap, 23 Dec 2026. Level 1-4 as in the article "How to visit".
+MAP_PLACES = [
+ (41.37533, 2.14944, 1, "Plaça d'Espanya", 'Площадь Испании'), (41.37116, 2.15174, 1, 'Magic Fountain', 'Волшебный фонтан'),
+ (41.37056, 2.14996, 1, 'Mies van der Rohe Pavilion', 'Павильон Миса ван дер Роэ'), (41.36860, 2.15346, 2, 'Museu Nacional (MNAC)', 'Национальный музей (MNAC)'),
+ (41.36955, 2.14676, 2, 'Poble Espanyol', 'Испанская деревня'), (41.36699, 2.15213, 2, 'Historic Botanical Garden', 'Исторический ботанический сад'),
+ (41.36472, 2.15565, 3, 'Olympic Stadium', 'Олимпийский стадион'), (41.36864, 2.16008, 3, 'Fundació Joan Miró', 'Фонд Жоана Миро'),
+ (41.36951, 2.15965, 3, 'Teatre Grec', 'Греческий театр'), (41.36874, 2.16347, 3, 'Funicular and Montjuïc Cable Car', 'Фуникулёр и канатка Монжуика'),
+ (41.37090, 2.17221, 3, 'Port Cable Car (Miramar)', 'Портовая канатка (Мирамар)'), (41.36710, 2.17145, 3, 'Cactus garden', 'Сад кактусов'),
+ (41.36668, 2.16946, 4, "Mirador de l'Alcalde", 'Мирадор-дель-Алькальде'), (41.36338, 2.16614, 4, 'Montjuïc Castle', 'Замок Монжуик')]
+MAP_T = {'en': ('Show the map of the hill', '14 places · the map loads from OpenStreetMap when you tap', ['The foot', 'The palace', 'The middle', 'The top'], 'Map of Montjuïc with the main places'),
+         'ru': ('Показать карту горы', '14 мест · карта загрузится с OpenStreetMap, когда вы нажмёте', ['Подножие', 'Дворец', 'Середина', 'Вершина'], 'Карта Монжуика с главными местами')}
+MAP_COL = ['#0b69b0', '#b3541e', '#2e7d4f', '#7a3e9d']
+def map_html(lang):
+    btn, note, lv, aria = MAP_T[lang]
+    pts = json.dumps([[a, b, l, e if lang == 'en' else ru] for a, b, l, e, ru in MAP_PLACES], ensure_ascii=False)
+    leg = ''.join(f'<span><i style="background:{c}"></i>{html.escape(x)}</span>' for c, x in zip(MAP_COL, lv))
+    return f'''<div class="mapbox"><div id="hillmap" role="region" aria-label="{aria}"><button type="button" class="btn" id="mapbtn">{btn}</button><span class="small">{note}</span></div><div class="maplegend">{leg}</div></div>
+<script>document.getElementById("mapbtn").addEventListener("click",function(){{var b=document.getElementById("hillmap"),P={pts},C={json.dumps(MAP_COL)};this.disabled=true;
+var c=document.createElement("link");c.rel="stylesheet";c.href="/lib/leaflet.css";document.head.appendChild(c);
+var s=document.createElement("script");s.src="/lib/leaflet.js";s.onload=function(){{b.innerHTML="";b.className="on";var m=L.map(b,{{scrollWheelZoom:false}});
+L.tileLayer("https://tile.openstreetmap.org/{{z}}/{{x}}/{{y}}.png",{{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}}).addTo(m);
+var g=L.featureGroup(P.map(function(p){{return L.circleMarker([p[0],p[1]],{{radius:9,color:"#fff",weight:2,fillColor:C[p[2]-1],fillOpacity:1}}).bindPopup(p[3]).bindTooltip(p[3])}})).addTo(m);m.fitBounds(g.getBounds(),{{padding:[24,24]}})}};document.head.appendChild(s)}});</script>
+'''
 
 # ---------------------------------------------------------------- body transform
 def transform(body_md, lang, slug):
@@ -173,6 +198,7 @@ def transform(body_md, lang, slug):
         if idx < len(parts):
             parts[idx] += fig_html(key, lang)
     h = ''.join(parts)
+    h = h.replace('<!--MAP-->', map_html(lang)) if '<!--MAP-->' in h else h
     if slug == SEE_SLUG:
         # put photos beside the sections they show (after the section heading's text, before the next H2)
         for num, key in SEE_PHOTOS:

@@ -135,6 +135,10 @@ a.stop{display:block;color:inherit;text-decoration:none;transition:transform .15
 .pc-hint{margin:12px 0 0;text-align:left}
 .buytoast{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:2147483600;display:flex;gap:12px;align-items:center;width:max-content;max-width:calc(100vw - 24px);background:#12304c;color:#fff;font-size:15px;line-height:1.35;padding:12px 14px 12px 18px;border-radius:12px;box-shadow:0 8px 28px rgba(0,0,0,.35)}.buytoast[hidden]{display:none}.buytoast button{background:none;border:0;color:#fff;font-size:24px;line-height:1;cursor:pointer;padding:4px 8px}
 
+
+.mapbox{margin:1.4em 0}#hillmap{min-height:190px;border:1px solid #cfe0ee;border-radius:12px;background:var(--soft);display:flex;flex-direction:column;gap:10px;align-items:center;justify-content:center;text-align:center;padding:16px}
+#hillmap.on{display:block;height:430px;padding:0;z-index:0;position:relative}@media(max-width:760px){#hillmap.on{height:360px}}
+.maplegend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;margin-top:8px}.maplegend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://montjuicguide.com/ru/things-to-see-on-montjuic/#article", "headline": "Что посмотреть на Монжуике: 14 мест и на что обратить внимание", "description": "Что посмотреть на Монжуике, от Волшебного фонтана до замка и сада кактусов: 14 мест, сколько стоит каждое и деталь, мимо которой обычно проходят.", "inLanguage": "ru", "url": "https://montjuicguide.com/ru/things-to-see-on-montjuic/", "mainEntityOfPage": "https://montjuicguide.com/ru/things-to-see-on-montjuic/", "image": "https://montjuicguide.com/img/palace-sunset-1600.webp", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Person", "name": "Eugene", "worksFor": {"@type": "Organization", "name": "TouringBee"}}, "publisher": {"@type": "Organization", "name": "TouringBee", "url": "https://touringbee.com/", "logo": {"@type": "ImageObject", "url": "https://montjuicguide.com/favicon-180.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://montjuicguide.com/ru/"}, {"@type": "ListItem", "position": 2, "name": "Что посмотреть на Монжуике: 14 мест и на что обратить внимание", "item": "https://montjuicguide.com/ru/things-to-see-on-montjuic/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Чем знаменит Монжуик?", "acceptedAnswer": {"@type": "Answer", "text": "Замком, Волшебным фонтаном, Олимпиадой 1992 года и видом на порт. Любители искусства едут к Миро и к романским фрескам."}}, {"@type": "Question", "name": "Что значит название?", "acceptedAnswer": {"@type": "Answer", "text": "Обычно его объясняют как «Еврейская гора»: в Средние века здесь было еврейское кладбище. По другой версии это «гора Юпитера». Историки не договорились."}}, {"@type": "Question", "name": "Что на Монжуике можно увидеть бесплатно?", "acceptedAnswer": {"@type": "Answer", "text": "Фонтан, террасу дворца, олимпийскую площадь, сады, смотровые и замок снаружи."}}, {"@type": "Question", "name": "Какая смотровая лучше?", "acceptedAnswer": {"@type": "Answer", "text": "Терраса дворца на закате, если нужен город. Мирадор-дель-Алькальде на рассвете, если нужно море."}}, {"@type": "Question", "name": "Можно ли попасть на Олимпийский стадион?", "acceptedAnswer": {"@type": "Answer", "text": "Иногда, если там нет мероприятия. Бывало, что гости приходили и заставали подготовку к матчу, так что не стройте вокруг него весь день."}}, {"@type": "Question", "name": "Стоит ли идти в Испанскую деревню?", "acceptedAnswer": {"@type": "Answer", "text": "Да, если вы любите ремёсла и архитектуру или едете с детьми и у вас есть два-три часа. В короткой первой поездке выберите замок."}}]}]}</script>
 </head>
@@ -279,6 +283,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 </tr>
 </tbody>
 </table></div>
+<p><em>Цены с сайтов <a href="https://ajuntament.barcelona.cat/castelldemontjuic/en/visit/planning-your-visit" target="_blank" rel="noopener">замка</a>, <a href="https://www.fmirobcn.org/en/" target="_blank" rel="noopener">Миро</a> и <a href="https://www.museunacional.cat/en" target="_blank" rel="noopener">Национального музея</a>, декабрь 2026. Испанская деревня и павильон Миса: билетные партнёры и городские каталоги.</em></p>
 
 <h2 id="1-ploschad-ispanii-i-las-arenas">1. Площадь Испании и Las Arenas</h2>
 <p>Площадь — это кольцо с памятником посередине, и большинство спешит через неё дальше. Посмотрите на две кирпичные башни в начале проспекта. Они повторяют колокольню Святого Марка в Венеции, и поставили их в 1929 году со смыслом: представление начинается здесь.</p>
@@ -339,12 +344,12 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <p>Это тенистая сторона горы: лестницы, вода в каналах, розы и почти никого. Театр под открытым небом по соседству выглядит античным. Его построили в 1929 году в заброшенной каменоломне, и скала служит задником сцены. Летом здесь главная площадка фестиваля Grec.</p>
 <figure class="tall"><img src="/img/satan-fountain.webp" width="720" height="756" loading="lazy" decoding="async" alt="Рогатая каменная голова, из которой льётся вода, в нише под плющом в садах Ларибаль"></figure>
 
-<p><strong>Обратите внимание:</strong> на рогатую каменную голову, которая плюётся водой из ниши под плющом. У этой улыбки есть история, вы услышите её на <a target="_blank" rel="noopener" class="bokunButton inlinebuy" href="https://widgets.bokun.io/online-sales/4f9bd8ae-fd78-4645-a63e-e9dbeda3f294/experience/884618?lang=ru" data-src="https://widgets.bokun.io/online-sales/4f9bd8ae-fd78-4645-a63e-e9dbeda3f294/experience/884618?partialView=1&amp;lang=ru">аудиопрогулке</a>.</p>
+<p><strong>Обратите внимание:</strong> на рогатую каменную голову, которая плюётся водой из ниши под плющом. У этой улыбки есть история, но её мы бережём для аудиопрогулки.</p>
 
 <h2 id="11-sad-kaktusov">11. Сад кактусов</h2>
 <p>Сады Коста-и-Льобера висят на тёплом склоне над портом, под Мирамаром. Одна путешественница назвала их главным восторгом дня наравне с канаткой: бесплатно, огромно и почти безлюдно. Утром вы можете оказаться здесь совсем одни.</p>
 <p>Тут тепло, даже когда в городе нужна куртка. Часть дорожек закрыта, а сам сад уходит вниз дальше, чем кажется от входа.</p>
-<p><strong>Обратите внимание:</strong> на высокие кактусы на фоне портовых кранов. Такого вида нет ни в одном другом саду Барселоны.</p>
+<p><strong>Обратите внимание:</strong> на высокие кактусы на фоне портовых кранов.</p>
 
 <h2 id="12-mirador-del-alkalde">12. Мирадор-дель-Алькальде</h2>
 <p>Терраса ниже замка, вымощенная мозаикой из бутылок, трубок и деталей машин. Отсюда одним поворотом головы видно порт, отель W на пляже и Саграда-Фамилию. Вход свободный.</p>
@@ -414,7 +419,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <tr>
 <td><strong>1</strong></td>
 <td>Терраса Национального музея</td>
-<td>Лучший бесплатный вид на город</td>
+<td>Весь город перед вами, и бесплатно</td>
 </tr>
 <tr>
 <td><strong>2</strong></td>
@@ -424,7 +429,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <tr>
 <td><strong>3</strong></td>
 <td>Мирадор-дель-Алькальде</td>
-<td>Лучший бесплатный вид на море</td>
+<td>Порт и море, тоже бесплатно</td>
 </tr>
 <tr>
 <td><strong>4</strong></td>
@@ -435,6 +440,37 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <td><strong>5</strong></td>
 <td>Волшебный фонтан</td>
 <td>Конец дня, и метро рядом</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Что и когда закрыто</h3>
+<div class="tablewrap"><table class="cmp">
+<thead>
+<tr>
+<th>Место</th>
+<th>Когда закрыто</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Национальный музей</strong></td>
+<td>По понедельникам и в воскресенье после обеда. Крыша закрыта на ремонт</td>
+</tr>
+<tr>
+<td><strong>Фонд Жоана Миро</strong></td>
+<td>По понедельникам, кроме некоторых праздников</td>
+</tr>
+<tr>
+<td><strong>Замок Монжуик</strong></td>
+<td>Зимой после 18:00, 25 декабря и 1 января</td>
+</tr>
+<tr>
+<td><strong>Волшебный фонтан</strong></td>
+<td>Зимой с воскресенья по среду обычных шоу нет</td>
+</tr>
+<tr>
+<td><strong>Олимпийский стадион</strong></td>
+<td>В дни матчей и концертов</td>
 </tr>
 </tbody>
 </table></div>

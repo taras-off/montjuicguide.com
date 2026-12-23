@@ -14,7 +14,7 @@ You can cross Montjuïc in an hour and see almost nothing. The hill does not exp
 
 A self-guided tour solves that without tying you to a group. You choose the day and the hour, you press play when you reach a place, and you stop for a coffee when you feel like it.
 
-This page is for anyone deciding whether a self-guided walk suits them, and for those who have already bought it and want to know how to start. You will find out what the €9.99 covers and what it does not, how hard the climb is, where people get stuck and how to combine the walk with the castle, the museums and the fountain. We made the guide ourselves, so read this as the maker's description, with the limits included.
+This page is for anyone deciding whether a self-guided walk suits them, and for those who have already bought it and want to know how to start. You will find out what the €9.99 covers and what it does not, how hard the climb is, where people get stuck and how to combine the walk with the castle, the museums and the fountain. We made the guide ourselves, so read this as the maker's description, with the limits included. Prices and hours were checked in December 2026.
 
 ---
 
@@ -37,19 +37,31 @@ The texts were written by a professional historian. The map shows where you are,
 
 ## What the walk covers
 
-We won't print the full route here, because the order and the side turns are what you pay for. The outline is simple. The walk begins on the big square, climbs past the fountain to the palace, crosses the Olympic area, slips into the gardens and finishes under the walls of the fortress.
+We won't print the full route here, because the order and the side turns are what you pay for. What we can tell you is where it begins, on the big square, and where it ends, under the walls of the fortress.
 
-On the way you meet:
+Somewhere in between, in no particular order, you meet:
 
-- the exhibition of 1929, and the buildings that were supposed to disappear after it;
-- the four columns that a government pulled down and a city put back;
+- a theatre in a quarry;
 - a pavilion that became famous after it was demolished;
-- the Olympic stadium, which waited more than half a century for its Games;
 - a marathon runner and the last kilometres of his race;
-- a theatre in a quarry, a garden of sculptures and Miró's white building;
-- the cable car, and the castle that Barcelona feared for three centuries.
+- the four columns that a government pulled down and a city put back;
+- Miró's white building and a garden of sculptures;
+- a stadium that waited more than half a century for its Games;
+- a fortress that Barcelona had reasons to fear.
 
 Many visitors turn back at the museum terrace. A traveller who went on found the Olympic area almost empty on a July Sunday, five minutes from the packed steps. The quiet part starts right behind the palace, and it takes up most of the route.
+
+---
+
+## What walkers say about the hill
+
+These notes come from people who filmed their own visits. They are not our customers and were not using our guide, so take them as plain experience.
+
+- **The quiet is closer than you think.** One visitor found the Historic Botanical Garden by accident while walking round the Museu Nacional. The sounds there were water and birds, and no city at all.
+- **The outer walls belong to the walkers.** Most people stay on the main terrace of the castle. Along the bastions you can have the view to yourself.
+- **From a distance the castle disappoints.** One family said it looked more like a tower than a castle. Then they went up, and the view over the city and the sea won them over.
+- **Parents find help at the top.** When the walls were too hot, a family with a baby moved to the covered corner by the castle's restaurant, where there was a breeze. They also found a changing table inside.
+- **The way down is shorter than it looks.** And it passes Mirador de l'Alcalde, which costs nothing.
 
 ---
 
@@ -64,6 +76,15 @@ Many visitors turn back at the museum terrace. A traveller who went on found the
 | **Headphones** | – | Bring your own |
 
 It is not a ticket, and nobody will be waiting for you at the square. If you want the castle on the same day, buy that ticket on the [castle's own website](https://ajuntament.barcelona.cat/castelldemontjuic/en/visit/planning-your-visit). All prices are together on our page about [castle and cable car tickets](/montjuic-castle-tickets-opening-hours/).
+
+### What may be closed when you walk
+
+| Place | Closed | Does it affect the walk? |
+|---|---|---|
+| **The hill and its viewpoints** | Never | You can start at any hour |
+| **Museu Nacional and the Miró** | Mondays, with a few exceptions | No, the stories are told from outside |
+| **Teatre Grec** | Around performances in summer | You see less of the stage |
+| **Castle** | After 18:00 from November to February, after 20:00 in other months | Only if you want to go in |
 
 ---
 

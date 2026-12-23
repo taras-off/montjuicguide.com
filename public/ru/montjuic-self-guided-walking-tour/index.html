@@ -135,6 +135,10 @@ a.stop{display:block;color:inherit;text-decoration:none;transition:transform .15
 .pc-hint{margin:12px 0 0;text-align:left}
 .buytoast{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:2147483600;display:flex;gap:12px;align-items:center;width:max-content;max-width:calc(100vw - 24px);background:#12304c;color:#fff;font-size:15px;line-height:1.35;padding:12px 14px 12px 18px;border-radius:12px;box-shadow:0 8px 28px rgba(0,0,0,.35)}.buytoast[hidden]{display:none}.buytoast button{background:none;border:0;color:#fff;font-size:24px;line-height:1;cursor:pointer;padding:4px 8px}
 
+
+.mapbox{margin:1.4em 0}#hillmap{min-height:190px;border:1px solid #cfe0ee;border-radius:12px;background:var(--soft);display:flex;flex-direction:column;gap:10px;align-items:center;justify-content:center;text-align:center;padding:16px}
+#hillmap.on{display:block;height:430px;padding:0;z-index:0;position:relative}@media(max-width:760px){#hillmap.on{height:360px}}
+.maplegend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;margin-top:8px}.maplegend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://montjuicguide.com/ru/montjuic-self-guided-walking-tour/#article", "headline": "Аудиогид по Монжуику: самостоятельная прогулка от площади до замка", "description": "Аудиогид по Монжуику на русском: 23 точки, офлайн-карта с GPS и около часа историй. Что внутри, как начать прогулку и за что платить отдельно.", "inLanguage": "ru", "url": "https://montjuicguide.com/ru/montjuic-self-guided-walking-tour/", "mainEntityOfPage": "https://montjuicguide.com/ru/montjuic-self-guided-walking-tour/", "image": "https://montjuicguide.com/img/palace-sunset-1600.webp", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Person", "name": "Eugene", "worksFor": {"@type": "Organization", "name": "TouringBee"}}, "publisher": {"@type": "Organization", "name": "TouringBee", "url": "https://touringbee.com/", "logo": {"@type": "ImageObject", "url": "https://montjuicguide.com/favicon-180.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://montjuicguide.com/ru/"}, {"@type": "ListItem", "position": 2, "name": "Аудиогид по Монжуику: самостоятельная прогулка от площади до замка", "item": "https://montjuicguide.com/ru/montjuic-self-guided-walking-tour/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Есть ли аудиогид по Монжуику на русском?", "acceptedAnswer": {"@type": "Answer", "text": "Да. В нашем 23 точки и офлайн-карта с GPS. Вы гуляете одни, в любое время, за €9,99."}}, {"@type": "Question", "name": "Сколько занимает прогулка по Монжуику?", "acceptedAnswer": {"@type": "Answer", "text": "Около двух с половиной часов с остановками, с замком — полдня. Одни записи длятся примерно час."}}, {"@type": "Question", "name": "Нужен ли интернет?", "acceptedAnswer": {"@type": "Answer", "text": "Только чтобы загрузить маршрут. Потом карта, GPS и аудио работают офлайн."}}, {"@type": "Question", "name": "Входит ли в аудиогид замок или канатная дорога?", "acceptedAnswer": {"@type": "Answer", "text": "Нет, они продаются отдельно. Прогулка заканчивается у замка, а заходить или нет, решите на месте."}}, {"@type": "Question", "name": "Что взять с собой?", "acceptedAnswer": {"@type": "Answer", "text": "Заряженный телефон, наушники, воду и обувь для подъёма. Маршрут загрузите до выхода из отеля."}}, {"@type": "Question", "name": "Подойдёт ли прогулка детям?", "acceptedAnswer": {"@type": "Answer", "text": "Да, если ребёнок может пару часов идти в гору. Канатка и горки в Испанской деревне — хорошая награда."}}, {"@type": "Question", "name": "Что делать, если дождь?", "acceptedAnswer": {"@type": "Answer", "text": "Прийти в другой день, доступ действует год. А в дождливый вечер выберите Национальный музей."}}]}]}</script>
 </head>
@@ -162,11 +166,11 @@ a.stop{display:block;color:inherit;text-decoration:none;transition:transform .15
 <a class="btn outline" href="https://www.tiqets.com/ru/barcelona-attractions-c66342/tickets-for-montjuic-cable-car-p974032/?partner=touringbee_limited-180893&amp;tq_campaign=montjuicguide" target="_blank" rel="noopener sponsored">Билеты на канатку</a></div>
 </div></div>
 <div class="wrap prose">
-<details class="toc"><summary>Содержание</summary><ol><li><a href="#chto-vy-poluchaete-za-9-99">Что вы получаете за €9,99</a></li><li><a href="#chto-vy-uvidite-po-doroge">Что вы увидите по дороге</a></li><li><a href="#chto-v-gid-ne-vhodit">Что в гид не входит</a></li><li><a href="#kak-nachat-shag-za-shagom">Как начать, шаг за шагом</a></li><li><a href="#tyazhelo-li-idti">Тяжело ли идти?</a></li><li><a href="#sovety-dlya-horoshey-progulki">Советы для хорошей прогулки</a></li><li><a href="#chastye-oshibki">Частые ошибки</a></li><li><a href="#esli-vremeni-malo">Если времени мало</a></li><li><a href="#voprosy-i-otvety">Вопросы и ответы</a></li><li><a href="#podarite-gore-odno-utro">Подарите горе одно утро</a></li><li><a href="#kuda-dalshe">Куда дальше</a></li></ol></details>
+<details class="toc"><summary>Содержание</summary><ol><li><a href="#chto-vy-poluchaete-za-9-99">Что вы получаете за €9,99</a></li><li><a href="#chto-vy-uvidite-po-doroge">Что вы увидите по дороге</a></li><li><a href="#chto-govoryat-o-gore-te-kto-po-ney-hodil">Что говорят о горе те, кто по ней ходил</a></li><li><a href="#chto-v-gid-ne-vhodit">Что в гид не входит</a></li><li><a href="#kak-nachat-shag-za-shagom">Как начать, шаг за шагом</a></li><li><a href="#tyazhelo-li-idti">Тяжело ли идти?</a></li><li><a href="#sovety-dlya-horoshey-progulki">Советы для хорошей прогулки</a></li><li><a href="#chastye-oshibki">Частые ошибки</a></li><li><a href="#esli-vremeni-malo">Если времени мало</a></li><li><a href="#voprosy-i-otvety">Вопросы и ответы</a></li><li><a href="#podarite-gore-odno-utro">Подарите горе одно утро</a></li><li><a href="#kuda-dalshe">Куда дальше</a></li></ol></details>
 <div class="quick"><p><strong>Коротко:</strong> наш <a target="_blank" rel="noopener" class="bokunButton inlinebuy" href="https://widgets.bokun.io/online-sales/4f9bd8ae-fd78-4645-a63e-e9dbeda3f294/experience/884618?lang=ru" data-src="https://widgets.bokun.io/online-sales/4f9bd8ae-fd78-4645-a63e-e9dbeda3f294/experience/884618?partialView=1&amp;lang=ru">аудиогид по Монжуику</a> — это прогулка в приложении. Она начинается на площади Испании и заканчивается у замка Монжуик: 23 точки, около часа записей и примерно два с половиной часа вместе с дорогой. Стоит €9,99, работает офлайн, доступ на год. Для самой прогулки входной билет не нужен.</p></div>
 <p>Монжуик можно пройти за час и почти ничего не увидеть. Гора ничего не объясняет. Вы идёте мимо четырёх белых колонн, которые ничего не держат, мимо бронзового бегуна у дороги, мимо каменного лица с недоброй улыбкой, и ни одна табличка не говорит, что они тут делают.</p>
 <p>Аудиогид отвечает на эти вопросы и не привязывает к группе. День и час выбираете вы. Дошли до места — нажали на кнопку. Захотели кофе — остановились.</p>
-<p>Страница пригодится и тем, кто ещё выбирает, и тем, кто уже купил и хочет понять, как начать. Здесь сказано, что входит в €9,99, а что нет, тяжело ли подниматься, где люди застревают и как совместить прогулку с замком, музеями и фонтаном. Гид делали мы сами, так что читайте это как рассказ автора, с честным списком ограничений.</p>
+<p>Страница пригодится и тем, кто ещё выбирает, и тем, кто уже купил и хочет понять, как начать. Здесь сказано, что входит в €9,99, а что нет, тяжело ли подниматься, где люди застревают и как совместить прогулку с замком, музеями и фонтаном. Гид делали мы сами, так что читайте это как рассказ автора, с честным списком ограничений. Цены и часы проверены в декабре 2026.</p>
 
 <div class="product-card" id="product">
 <img class="pc-img" width="1024" height="683" loading="lazy" decoding="async" src="/img/traveller-towers.webp" alt="Путешественница в соломенной шляпе снимает Венецианские башни со ступеней Монжуика">
@@ -223,20 +227,30 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <p>Тексты написал профессиональный историк. Карта показывает, где вы, а рассказы вы включаете сами. Ничто не заговорит в ушах, пока вы переходите дорогу или с кем-то беседуете.</p>
 
 <h2 id="chto-vy-uvidite-po-doroge">Что вы увидите по дороге</h2>
-<p>Полный маршрут мы здесь не печатаем: порядок и повороты в сторону — это то, за что вы платите. В общих чертах всё просто. Прогулка начинается на большой площади, поднимается мимо фонтана к дворцу, пересекает олимпийскую часть, ныряет в сады и заканчивается под стенами крепости.</p>
-<p>По дороге вам встретятся:</p>
+<p>Полный маршрут мы здесь не печатаем: порядок и повороты в сторону — это то, за что вы платите. Скажем только, что начинается прогулка на большой площади, а заканчивается под стенами крепости.</p>
+<p>Где-то между ними, нарочно вразнобой, вам встретятся:</p>
 <ul>
-<li>выставка 1929 года и здания, которые должны были исчезнуть после неё;</li>
-<li>четыре колонны, которые власть снесла, а город вернул;</li>
+<li>театр в каменоломне;</li>
 <li>павильон, который прославился уже после сноса;</li>
-<li>Олимпийский стадион, который ждал своих Игр больше полувека;</li>
 <li>марафонец и последние километры его забега;</li>
-<li>театр в каменоломне, сад скульптур и белое здание Миро;</li>
-<li>канатная дорога и замок, которого Барселона боялась три столетия.</li>
+<li>четыре колонны, которые власть снесла, а город вернул;</li>
+<li>белое здание Миро и сад скульптур;</li>
+<li>стадион, который ждал своих Игр больше полувека;</li>
+<li>крепость, которой у Барселоны были причины бояться.</li>
 </ul>
 <p>Многие поворачивают назад на террасе музея. Один путешественник пошёл дальше и увидел олимпийскую площадь почти пустой, в июльское воскресенье, в пяти минутах от забитой лестницы. Тихая часть начинается сразу за дворцом, и по ней проходит большая часть маршрута.</p>
 
 <figure><img src="/img/four-columns.webp" width="1024" height="683" loading="lazy" decoding="async" alt="Четыре белые колонны Пуч-и-Кадафалка перед Национальным музеем"></figure>
+<h2 id="chto-govoryat-o-gore-te-kto-po-ney-hodil">Что говорят о горе те, кто по ней ходил</h2>
+<p>Так рассказывают люди, которые снимали свои поездки на видео. Они не наши клиенты и гуляли без нашего гида, просто делились впечатлениями.</p>
+<ul>
+<li><strong>До тишины ближе, чем кажется.</strong> В Исторический ботанический сад один гость попал случайно, пока обходил Национальный музей. Слышно было воду и птиц, а город пропал.</li>
+<li><strong>Внешние стены достаются пешеходам.</strong> Почти все стоят на главной террасе замка. У бастионов можно остаться с видом наедине.</li>
+<li><strong>Издалека замок разочаровывает.</strong> Одной семье он показался скорее башней, чем замком. Потом они поднялись, и вид на город и море всё исправил.</li>
+<li><strong>Родителям наверху помогут.</strong> Когда на стенах стало слишком жарко, семья с малышом ушла в крытый уголок у ресторана замка, там дул ветерок. Внутри нашёлся и пеленальный столик.</li>
+<li><strong>Спуск короче, чем выглядит.</strong> И проходит мимо бесплатной смотровой Мирадор-дель-Алькальде.</li>
+</ul>
+
 <h2 id="chto-v-gid-ne-vhodit">Что в гид не входит</h2>
 <div class="tablewrap"><table class="cmp">
 <thead>
@@ -275,6 +289,38 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 </tbody>
 </table></div>
 <p>Это не билет, и на площади вас никто не встретит. Если хотите в замок в тот же день, купите вход на <a href="https://ajuntament.barcelona.cat/castelldemontjuic/en/visit/planning-your-visit" target="_blank" rel="noopener">сайте замка</a>. Все цены собраны в статье о <a href="/ru/montjuic-castle-tickets-opening-hours/">билетах в замок и на канатку</a>.</p>
+<h3>Что может быть закрыто во время прогулки</h3>
+<div class="tablewrap"><table class="cmp">
+<thead>
+<tr>
+<th>Место</th>
+<th>Когда закрыто</th>
+<th>Помешает ли прогулке</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Гора и смотровые</strong></td>
+<td>Никогда</td>
+<td>Начинайте в любой час</td>
+</tr>
+<tr>
+<td><strong>Национальный музей и Миро</strong></td>
+<td>По понедельникам, с редкими исключениями</td>
+<td>Нет, о них рассказываем снаружи</td>
+</tr>
+<tr>
+<td><strong>Греческий театр</strong></td>
+<td>Летом перед спектаклями и во время них</td>
+<td>Сцену увидите хуже</td>
+</tr>
+<tr>
+<td><strong>Замок</strong></td>
+<td>После 18:00 с ноября по февраль, после 20:00 в остальные месяцы</td>
+<td>Только если хотите внутрь</td>
+</tr>
+</tbody>
+</table></div>
 
 <h2 id="kak-nachat-shag-za-shagom">Как начать, шаг за шагом</h2>
 <ol>

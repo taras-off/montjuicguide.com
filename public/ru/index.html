@@ -135,6 +135,10 @@ a.stop{display:block;color:inherit;text-decoration:none;transition:transform .15
 .pc-hint{margin:12px 0 0;text-align:left}
 .buytoast{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:2147483600;display:flex;gap:12px;align-items:center;width:max-content;max-width:calc(100vw - 24px);background:#12304c;color:#fff;font-size:15px;line-height:1.35;padding:12px 14px 12px 18px;border-radius:12px;box-shadow:0 8px 28px rgba(0,0,0,.35)}.buytoast[hidden]{display:none}.buytoast button{background:none;border:0;color:#fff;font-size:24px;line-height:1;cursor:pointer;padding:4px 8px}
 
+
+.mapbox{margin:1.4em 0}#hillmap{min-height:190px;border:1px solid #cfe0ee;border-radius:12px;background:var(--soft);display:flex;flex-direction:column;gap:10px;align-items:center;justify-content:center;text-align:center;padding:16px}
+#hillmap.on{display:block;height:430px;padding:0;z-index:0;position:relative}@media(max-width:760px){#hillmap.on{height:360px}}
+.maplegend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;margin-top:8px}.maplegend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://montjuicguide.com/ru/#article", "headline": "Монжуик: полный путеводитель для самостоятельной прогулки", "description": "Как посетить Монжуик самостоятельно: цены на замок и канатную дорогу, подъём без очередей, бесплатные виды, расписание фонтана и аудиопрогулка.", "inLanguage": "ru", "url": "https://montjuicguide.com/ru/", "mainEntityOfPage": "https://montjuicguide.com/ru/", "image": "https://montjuicguide.com/img/palace-sunset-1600.webp", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Person", "name": "Eugene", "worksFor": {"@type": "Organization", "name": "TouringBee"}}, "publisher": {"@type": "Organization", "name": "TouringBee", "url": "https://touringbee.com/", "logo": {"@type": "ImageObject", "url": "https://montjuicguide.com/favicon-180.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://montjuicguide.com/ru/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Монжуик бесплатный?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Гора, сады, смотровые и олимпийская площадь бесплатны. Платят за замок, канатные дороги и музеи."}}, {"@type": "Question", "name": "Сколько стоит замок Монжуик?", "acceptedAnswer": {"@type": "Answer", "text": "€12, льготный билет €8. До 16 лет бесплатно. Для всех вход свободный по воскресеньям с 15:00 и в первое воскресенье месяца."}}, {"@type": "Question", "name": "Сколько времени нужно на Монжуик?", "acceptedAnswer": {"@type": "Answer", "text": "Два часа на террасу и вид от замка, полдня на прогулку, целый день с музеем и фонтаном."}}, {"@type": "Question", "name": "Стоит ли ехать на Монжуик?", "acceptedAnswer": {"@type": "Answer", "text": "Да, если у вас в Барселоне хотя бы три дня или вы здесь не впервые. В поездке на два дня отведите ему один вечер."}}, {"@type": "Question", "name": "Можно подняться на Монжуик пешком?", "acceptedAnswer": {"@type": "Answer", "text": "Да. От площади Испании это ровный подъём с лестницами и эскалаторами. От верхней станции фуникулёра до замка, по данным самого замка, 20–25 минут, местами круто."}}, {"@type": "Question", "name": "Какая канатная дорога идёт к замку?", "acceptedAnswer": {"@type": "Answer", "text": "Канатная дорога Монжуика (Telefèric de Montjuïc), она начинается у верхней станции фуникулёра. Портовая из Барселонеты останавливается ниже, в Мирамаре."}}, {"@type": "Question", "name": "Есть ли аудиогид по Монжуику на русском?", "acceptedAnswer": {"@type": "Answer", "text": "Да, наш: 23 точки от площади Испании до замка, около часа аудио и офлайн-карта с GPS. Стоит €9,99, работает на iOS и Android. Час — это длина записей, а сама прогулка занимает примерно два с половиной часа."}}]}, {"@type": "Product", "name": "Аудиогид по Монжуику", "description": "Наша аудиопрогулка начинается на площади Испании и заканчивается у замка Монжуик: 23 точки мимо Волшебного фонтана, Национального музея, Олимпийского кольца, садов и фонда Миро, с GPS и примерно часом рассказов, которые вы включаете сами. Карта, GPS и аудио работают офлайн после загрузки. Входные билеты для прогулки не нужны.", "image": "https://montjuicguide.com/img/traveller-towers.webp", "sku": "barcelonat3", "brand": {"@type": "Brand", "name": "TouringBee"}, "offers": {"@type": "Offer", "price": "9.99", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://montjuicguide.com/ru/"}}]}</script>
 </head>
@@ -192,7 +196,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 
 <h2 id="monzhuik-korotko">Монжуик коротко</h2>
 <div class="facts"><div class="fact"><div class="fk">Где</div><div class="fv">Юго-запад Барселоны, между площадью Испании и портом</div></div><div class="fact"><div class="fk">Что это</div><div class="fv">Гора-парк с крепостью, музеями, садами и объектами Олимпиады 1992 года</div></div><div class="fact"><div class="fk">Вход на гору</div><div class="fv">Бесплатно, днём и ночью</div></div><div class="fact"><div class="fk">Замок Монжуик</div><div class="fv">€12, бесплатно по воскресеньям с 15:00 и в первое воскресенье месяца</div></div><div class="fact"><div class="fk">Канатная дорога</div><div class="fv">€17,10 туда и обратно онлайн, €19 в кассе</div></div><div class="fact"><div class="fk">Волшебный фонтан</div><div class="fv">Бесплатно. С ноября по март: четверг — суббота, 20:00–21:00</div></div><div class="fact"><div class="fk">Сколько времени</div><div class="fv">Полдня на прогулку, день с музеями</div></div><div class="fact"><div class="fk">Как удобнее подняться</div><div class="fv">Автобус 150 от площади Испании или фуникулёр от метро Paral·lel</div></div><div class="fact"><div class="fk">Наш аудиогид</div><div class="fv">€9,99, 23 точки, около 1 часа аудио, офлайн, 6 языков, русский есть</div></div></div>
-<p><em>Проверено в декабре 2026 по официальным сайтам замка Монжуик, канатной дороги Монжуика, портовой канатной дороги, фонда Жоана Миро, Национального музея искусства Каталонии и мэрии Барселоны. Цены обычно меняются в январе, сверьтесь перед поездкой.</em></p>
+<p><em>Проверено в декабре 2026 по официальным сайтам <a href="https://ajuntament.barcelona.cat/castelldemontjuic/en/visit/planning-your-visit" target="_blank" rel="noopener">замка Монжуик</a>, <a href="https://www.telefericdemontjuic.cat/en/teleferic-fares-and-prices" target="_blank" rel="noopener">канатной дороги Монжуика</a>, <a href="https://www.telefericodebarcelona.com/en/barcelona-cable-car/" target="_blank" rel="noopener">портовой канатной дороги</a>, <a href="https://www.fmirobcn.org/en/" target="_blank" rel="noopener">фонда Жоана Миро</a>, <a href="https://www.museunacional.cat/en" target="_blank" rel="noopener">Национального музея искусства Каталонии</a> и <a href="https://www.barcelona.cat/en/what-to-do-in-bcn/magic-fountain/magic-fountains-show-times" target="_blank" rel="noopener">мэрии Барселоны</a>. Цены обычно меняются в январе, сверьтесь перед поездкой.</em></p>
 
 <h2 id="pochemu-monzhuik-stoit-poloviny-dnya">Почему Монжуик стоит половины дня</h2>
 <p>С большинства смотровых площадок Барселоны вы глядите на город со стороны гор, а море где-то на заднем плане. Монжуик стоит с другой стороны. Порт прямо под ногами, за ним город, а горы замыкают картину. Один путешественник уже видел остальные площадки и признал: здесь всё иначе, потому что гора стоит на самом краю города.</p>
@@ -232,7 +236,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 </tr>
 <tr>
 <td><strong>Национальный музей (MNAC)</strong></td>
-<td>Каталонское искусство во дворце, перед ним лучшая бесплатная терраса</td>
+<td>Каталонское искусство во дворце, перед ним бесплатная смотровая терраса</td>
 <td>€12, терраса бесплатно</td>
 </tr>
 <tr>
@@ -280,7 +284,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 <p>Есть только два часа? Дойдите от площади Испании до террасы Национального музея и поезжайте на 150-м к замку. Тихая половина горы останется на другой раз, а возвращаются сюда как раз ради неё.</p>
 
 <h2 id="bilety-za-chto-platite-a-za-chto-net">Билеты: за что платите, а за что нет</h2>
-<p>Билета «на Монжуик» не существует. Каждое место продаёт свой, а лучшие виды не стоят ничего.</p>
+<p>Билета «на Монжуик» не существует. Каждое место продаёт свой, а главные смотровые бесплатны.</p>
 <div class="tablewrap"><table class="cmp">
 <thead>
 <tr>
@@ -328,7 +332,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 </tbody>
 </table></div>
 <p>Заранее есть смысл брать билет на канатку: сэкономите 10% и одну очередь из двух. Замок продаёт билеты онлайн только на своём сайте, поэтому с посредниками осторожнее.</p>
-<p>Про саму гору эти билеты почти ничего не расскажут. Этим занимается наш <a target="_blank" rel="noopener" class="bokunButton inlinebuy" href="https://widgets.bokun.io/online-sales/4f9bd8ae-fd78-4645-a63e-e9dbeda3f294/experience/884618?lang=ru" data-src="https://widgets.bokun.io/online-sales/4f9bd8ae-fd78-4645-a63e-e9dbeda3f294/experience/884618?partialView=1&amp;lang=ru">аудиогид</a>: кого раздражали четыре колонны, почему павильон пришлось строить дважды и что крепость сделала с городом внизу. Все цены собраны в статье о <a href="/ru/montjuic-castle-tickets-opening-hours/">билетах в замок и на канатную дорогу</a>.</p>
+<p>Все цены собраны в статье о <a href="/ru/montjuic-castle-tickets-opening-hours/">билетах в замок и на канатную дорогу</a>.</p>
 
 <figure><img src="/img/montjuic-castle.webp" width="1024" height="683" loading="lazy" decoding="async" alt="Сад во рву, мост и дозорная башня замка Монжуик"></figure>
 <div class="partner inline"><img width="800" height="533" loading="lazy" src="/img/cable-car-card.webp" alt=""><div class="p-body"><div class="plabel">Tiqets · партнёр</div><h3>Канатная дорога Монжуика, туда и обратно</h3><div class="meta">От станции фуникулёра до замка · онлайн дешевле, чем в кассе · вход в замок отдельно</div><a class="btn" href="https://www.tiqets.com/ru/barcelona-attractions-c66342/tickets-for-montjuic-cable-car-p974032/?partner=touringbee_limited-180893&amp;tq_campaign=montjuicguide" target="_blank" rel="noopener sponsored">Смотреть билеты →</a></div></div><h2 id="skolko-vremeni-nuzhno-na-monzhuik">Сколько времени нужно на Монжуик</h2>
@@ -395,6 +399,12 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 </tr>
 </tbody>
 </table></div>
+<h3>Если времени мало</h3>
+<ul>
+<li><strong>Один час:</strong> площадь Испании, фонтан и терраса Национального музея. Потом обратно к метро.</li>
+<li><strong>Два часа:</strong> та же терраса, автобус 150 к замку и прогулка вдоль внешних стен.</li>
+<li><strong>Один вечер:</strong> терраса на закате, а в дни шоу ещё и фонтан.</li>
+</ul>
 
 <h2 id="kogda-priezzhat">Когда приезжать</h2>
 <p><strong>Сначала выберите час, потом месяц.</strong> У замка и на южном склоне почти нет тени, и летом с 12:00 до 17:00 здесь тяжело. Один путешественник сжёг руку в апреле. Другая уехала с красным носом, хотя мазалась кремом.</p>

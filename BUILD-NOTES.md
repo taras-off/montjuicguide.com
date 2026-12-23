@@ -32,3 +32,9 @@
 - Zone montjuicguide.com on Cloudflare (NS nile/opal.ns.cloudflare.com set at Namecheap). Namecheap parking A/CNAME removed. Custom domains: montjuicguide.com, www.montjuicguide.com; redirect rule www → root (301); Always Use HTTPS on. AI crawlers allowed, robots.txt not modified by Cloudflare.
 - Zaraz: config copied from dubrovnikwalk.com (GA4 G-VT08P699TS with hidden IP, TB click events, consent in 8 languages), banner in the site's blue.
 - Search Console: sc-domain:montjuicguide.com verified by DNS TXT; sitemap.xml submitted.
+
+## Audit against the Master Editorial Brief (23 Dec 2026)
+- EN articles 1,800+ words, RU shorter by decision of Eugene. At most two text links to the guide per article (quick answer, conclusion); the template adds the product block, hero and sticky buttons.
+- Experience notes: travellers from "База знаний Монжуик" (notes on YouTube videos), never "our team".
+- Map in `how-to-visit-montjuic`: `<!--MAP-->` in the markdown, places in MAP_PLACES (OpenStreetMap coordinates), Leaflet 1.9.4 in public/lib, tiles load on tap. Places only, no route.
+- January 2027: delete the sentence with the 2026 Port Cable Car fares (tickets article, EN and RU).
