@@ -26,3 +26,9 @@
 - January 2027: cable car fares, fares of TMB, Poble Espanyol prices.
 - March 2027: fountain times from April, funicular summer hours, rooftop of the Museu Nacional.
 - Every December: everything.
+
+## Deployment (23 Dec 2026)
+- Cloudflare Worker `montjuicguide-com` (static assets from ./public), auto-deploys on push to main.
+- Zone montjuicguide.com on Cloudflare (NS nile/opal.ns.cloudflare.com set at Namecheap). Namecheap parking A/CNAME removed. Custom domains: montjuicguide.com, www.montjuicguide.com; redirect rule www → root (301); Always Use HTTPS on. AI crawlers allowed, robots.txt not modified by Cloudflare.
+- Zaraz: config copied from dubrovnikwalk.com (GA4 G-VT08P699TS with hidden IP, TB click events, consent in 8 languages), banner in the site's blue.
+- Search Console: sc-domain:montjuicguide.com verified by DNS TXT; sitemap.xml submitted.
