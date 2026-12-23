@@ -1,0 +1,28 @@
+# montjuicguide.com: build notes
+
+- Rebuild: `pip install markdown pillow && python3 build.py && python3 tools/qa.py public`. Cloudflare output dir is `public`, no build command.
+- Bókun channel: montjuicguide.com, id 466339, UUID in `bokun_channel.txt` (created 23 Dec 2026).
+- Product: barcelonat3, Bókun experience 884618, 23 stops, €9.99. Start: Plaça d'Espanya, end: Montjuïc Castle. "2.5 hours" in the app data is the walk. The audio is about 1 hour (9,900 words of script at normal speed).
+- Guide languages (ID codes sheet, 23 Dec 2026): EN ES DE IT PL RU. No FR, no PT.
+- Status 23 Dec 2026: EN master and RU. ES, DE, IT and PL follow after the review of EN and RU. A language goes live when `content/<lang>/`, `UI/ALT/MENU_LABEL/GUIDE_NOTE[<lang>]` in ui_i18n.py and `legal/<lang>.json` exist. Non-English languages need `pc_hint`, `buy_toast` and `close`, because the Bókun form preselects English.
+- Before publishing a localization: `python3 tools/check_l10n.py ru` (same H2, tables, links and numbers as EN).
+- Cross-sell opens the same Bókun window: Gothic Quarter 791418 (all site languages), Gaudí 1191260 (EN ES DE RU).
+- Partners: Tiqets (cable car p974032, Miró p973973, Poble Espanyol l71632), GetYourGuide l45, Booking (Poble-sec).
+- The guide script is not reproduced: the texts were checked against it with 7-word shingles (EN), no overlap. The stop order is not published.
+- Traveller remarks come from the Montjuïc knowledge base (notes on 26 videos) and are worded as other people's experience, never as "we".
+
+## Facts checked 23 Dec 2026
+| Source | What |
+|---|---|
+| Castle website | €12/€8, under 16 free, Sundays from 15:00 and first Sunday, hours, tours €16/€4 |
+| telefericdemontjuic.cat | 2026 fares and hours; 2027 fares not published yet |
+| telefericodebarcelona.com | €12.50/€20, from 1 Jan 2027 €14.50/€23; Jaume I tower closed |
+| fmirobcn.org | €17/€18, hours, holiday Mondays 2027 |
+| museunacional.cat | €12/€2, hours, free Saturday needs a booking, rooftop closed for works |
+| barcelona.cat | Magic Fountain, 1 Nov–31 Mar: Thu–Sat 20:00–21:00 |
+| Secondary | Poble Espanyol €14.40/€16, Mies €9, funicular winter hours, TMB fares 2027, summer fountain times of 2026 |
+
+## Check again
+- January 2027: cable car fares, fares of TMB, Poble Espanyol prices.
+- March 2027: fountain times from April, funicular summer hours, rooftop of the Museu Nacional.
+- Every December: everything.
