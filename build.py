@@ -454,6 +454,7 @@ def write(rel, s):
     p = os.path.join(PUB, rel.lstrip('/'))
     if p.endswith('/'): p += 'index.html'
     os.makedirs(os.path.dirname(p), exist_ok=True)
+    s = re.sub(r'(\d) (€|%|°C)', '\\1\u00a0\\2', s)   # keep "12 €" on one line
     open(p, 'w', encoding='utf-8').write(s)
 
 def build_lang(lang, arts, menu):
