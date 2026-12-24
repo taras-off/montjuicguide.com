@@ -310,7 +310,7 @@ UI['it'] = dict(brand_a='Montjuïc', brand_b='Guide', guides='Guide', all_guides
    mt_p='Stessa app, stesso formato: una mappa GPS offline e un racconto a ogni tappa.', mt_meta='Passeggiata con audioguida · GPS · offline',
    au_h='L\'autore', au_p=['Questa guida è scritta da <strong>Eugene</strong>, fondatore di TouringBee e della rete di viaggi paris10.travel. TouringBee realizza audioguide dal 2019, compresa questa passeggiata sul Montjuïc.',
       'Prezzi e orari sono verificati sui siti ufficiali del castello, delle funivie, dei musei e del Comune, con la data del controllo. Le note su code, caldo e folla vengono da viaggiatori che hanno filmato o raccontato la loro visita, e quando conta lo diciamo.'],
-   fi_h='Sul Montjuïc con le storie nelle orecchie', fi_p='Parti da Plaça d\'Espanya, voltati a metà scalinata e arriva sotto le mura del castello, con il mare ai tuoi piedi.', fi_btn='Acquista l\'audioguida — 9,99 €')
+   fi_h='Sul Montjuïc con le storie nelle orecchie', fi_p='Parti da Plaça d\'Espanya, voltati sulla scalinata e arriva sotto le mura del castello, con il mare ai tuoi piedi.', fi_btn='Acquista l\'audioguida — 9,99 €')
 ALT['it'] = dict(zip(_AK, ['Il palazzo del Museu Nacional sul Montjuïc sotto un cielo rosso al tramonto, con le cascate davanti',
  'Il Museu Nacional sul Montjuïc con le quattro colonne e le fontane accese', 'Un arcobaleno negli spruzzi della Fontana Magica, con le Torri Veneziane sullo sfondo',
  'Una viaggiatrice con il cappello di paglia fotografa le Torri Veneziane dalla scalinata del Montjuïc', 'Le quattro colonne bianche di Puig i Cadafalch davanti al Museu Nacional',
