@@ -32,7 +32,7 @@ This page puts every Montjuïc price in one place, so you can decide what to boo
 
 *Source: [Montjuïc Castle](https://ajuntament.barcelona.cat/castelldemontjuic/en/visit/planning-your-visit), checked in December 2026.*
 
-The castle warns that it sells online only through its own site and has no agreement with other sellers. If you see a "castle ticket" for €20 somewhere else, look at what is really in the package. Tickets are not refundable.
+The castle warns that it sells online only through its own site and has no agreement with other sellers. If you see a "castle ticket" for €20 somewhere else, look at what is really in the package. Tickets are not refunded, except in proven cases of force majeure.
 
 ---
 
@@ -42,13 +42,13 @@ The castle warns that it sells online only through its own site and has no agree
 |---|---|---|
 | **Castle, March–October** | 10:00–20:00, last tickets 19:30 | – |
 | **Castle, November–February** | 10:00–18:00, last tickets 17:30 | 25 December, 1 January |
-| **Montjuïc Cable Car, January–February** | 10:00–18:00 | – |
+| **Montjuïc Cable Car, January–February** | 10:00–18:00 | Until 14:30 on 1 and 6 January |
 | **Montjuïc Cable Car, March–May and October** | 10:00–19:00 | – |
 | **Montjuïc Cable Car, June–September** | 10:00–21:00 | – |
-| **Montjuïc Cable Car, November–December** | 10:00–18:00 | – |
-| **Port Cable Car, winter** | 11:00, last trip 17:30 | See its website |
+| **Montjuïc Cable Car, November–December** | 10:00–18:00 | Until 14:30 on 25 December |
+| **Port Cable Car, winter** | 11:00–17:30 | 25 December |
 
-On 25 December, 1 January and 6 January the Montjuïc Cable Car runs only from 10:00 to 14:30. In bad weather the castle may close parts of the site, and in strong wind the cable cars can stop.
+The last boarding of the Montjuïc Cable Car is 15 minutes before closing time, or 20 minutes for the full route. On a winter day that means 17:40, and 14:10 on 25 December, 1 and 6 January. In bad weather the castle may close parts of the site, and in strong wind the cable cars can stop.
 
 From June to September the cable car runs an hour longer than the castle is open. That makes the evening ride down a good one, as long as you have a return ticket: the counter may be busy.
 
@@ -73,9 +73,9 @@ How it works:
 - **A return ticket** lets you leave at each station, walk around and board again on the same day.
 - **A one-way ticket** covers one ride between two stations.
 
-You can buy the return on the official site or compare [Montjuïc cable car tickets on Tiqets](https://www.tiqets.com/en/barcelona-attractions-c66342/tickets-for-montjuic-cable-car-p974032/?partner=touringbee_limited-180893&tq_campaign=montjuicguide). With an online voucher you may still have to show it at the ticket office.
+You can buy the return on the official site or compare [Montjuïc cable car tickets on Tiqets](https://www.tiqets.com/en/barcelona-attractions-c66342/tickets-for-montjuic-cable-car-p974032/?partner=touringbee_limited-180893&tq_campaign=montjuicguide). The €17.10 is the price on the official site, so check the total on the partner's page. You may still need to show an online voucher at the ticket office.
 
-**Is it worth it?** As transport, no: bus 150 does the same trip for the price of a bus ride. As a view, yes, if you like heights. A family who paid about €11 for one way first thought it was a joke, because the ride looked so short. Then they saw where the line went and changed their minds.
+**Is it worth it?** As transport, no: bus 150 does the same trip for the price of a bus ride. If you enjoy heights, the view is reason enough. A family who paid about €11 for one way first thought it was a joke, because the ride looked so short. Then they saw where the line went and changed their minds.
 
 ---
 
@@ -88,7 +88,7 @@ The red cabins that cross the harbour belong to the Port Cable Car (Teleférico 
 | **One way** | €14.50 |
 | **Return** | €23 |
 
-*Source: [Port Cable Car](https://www.telefericodebarcelona.com/en/barcelona-cable-car/). Until 31 December 2026 the fares are €12.50 and €20. The middle tower, Jaume I, is closed.*
+*Source: [Port Cable Car](https://www.telefericodebarcelona.com/es/horarios/). Until 31 December 2026 the fares are €12.50 and €20. The middle tower, Jaume I, is closed.*
 
 It does not take you to the castle. From Miramar you walk about ten minutes to the funicular and the other cable car. The lift in the tower is small, for about seven people, so the queue moves slowly. Travellers advise booking online or coming at opening time. One of them paid for a return and never used the second half, because she walked down the other side of the hill.
 
@@ -98,17 +98,17 @@ It does not take you to the castle. From Miramar you walk about ten minutes to t
 
 | Place | Adult price | Free or cheaper |
 |---|---|---|
-| **Museu Nacional (MNAC)** | €12 | Saturdays from 15:00 and the first Sunday, with an online booking. €2 for the building only |
-| **Fundació Joan Miró** | €17 online, €18 at the door | Under 12 free. €11 online for ages 13–25 and over 65 |
-| **Poble Espanyol** | €14.40 in advance, €16 on the day | Children 4–12 €9 online. Under 4 free |
-| **Mies van der Rohe Pavilion** | €9 | Under 16 free |
-| **Barcelona Botanical Garden** | Paid entry | Free on Sundays from 15:00 and the first Sunday |
+| **Museu Nacional (MNAC)** | €12 | Saturdays from 15:00 and the first Sunday, with an online booking. €2 for the building without the collections |
+| **Fundació Joan Miró** | €17 online, €18 at the door | Under 12 free. €11 online for students aged 13–25 and people over 65 |
+| **Poble Espanyol** | €14.40 in advance, €16 on the day, online too | Children 4–12 €9 in advance. Under 4 free |
+| **Mies van der Rohe Pavilion** | €9 | Under 16 free. Everyone free on the first Sunday |
+| **Barcelona Botanical Garden** | €5, reduced €2.50 | Under 16 free. Everyone free on Sundays from 15:00 and the first Sunday |
 
-*Museu Nacional and Miró: official sites, December 2026. Poble Espanyol and the pavilion: ticket partners and city listings, 2026.*
+*Museu Nacional, Miró and the Botanical Garden: official sites, December 2026. Poble Espanyol and the pavilion: ticket partners and city listings, 2026.*
 
-The €2 ticket at the Museu Nacional used to be the cheap way to the roof. For now the rooftop is closed for improvement works, so check before you pay for it. The terrace in front of the main door is free and has the view that you know from the photos.
+The €2 ticket at the Museu Nacional normally includes the roof. For now the rooftop is closed for improvement works, so check before you pay for it. The terrace in front of the main door is free and has the view that you know from the photos.
 
-For a first visit, [Poble Espanyol tickets](https://www.tiqets.com/en/poble-espanyol-tickets-l71632/?partner=touringbee_limited-180893&tq_campaign=montjuicguide) make sense in the afternoon. The shops close earlier than the village, and the lights come on at dusk.
+For a first visit, [Poble Espanyol tickets](https://www.tiqets.com/en/poble-espanyol-tickets-l71632/?partner=touringbee_limited-180893&tq_campaign=montjuicguide) are best used in the afternoon. The shops close earlier than the village, and the lights come on at dusk.
 
 ---
 
@@ -134,7 +134,7 @@ You can spend a whole morning going from one of these places to the next without
 | **Montjuïc Cable Car** | Yes, for the 10% discount |
 | **Port Cable Car** | Yes, at weekends and in summer |
 | **Museu Nacional on a free Saturday** | Yes, free entry needs an online reservation |
-| **Miró** | Saves €1 and a short queue |
+| **Miró** | It saves €1 and time at the desk |
 | **Audio guide** | No. Buy it any time and download it on Wi-Fi |
 
 ---
@@ -163,7 +163,7 @@ You can spend a whole morning going from one of these places to the next without
 
 - **Come on Sunday at 14:45, not at 17:00.** The free hours are popular, and in winter only three of them are left.
 - **Bring proof of age for teenagers.** Entry is free only under 16.
-- **Take the guided tour on a free Sunday.** English is at 13:00, Spanish at 15:30 and Catalan at 16:30. On ordinary Sundays only the later two fall in the free hours. On the first Sunday of the month all three cost €4.
+- **Take the guided tour on a free day.** English is at 13:00, Spanish at 15:30 and Catalan at 16:30. On ordinary Sundays only the later two fall in the free hours. On the first Sunday of the month all three cost €4.
 - **Leave the dog at the hotel.** Pets are not allowed in the castle.
 - **Look for the covered area by the café.** A family with a baby found shade and a breeze there, and a changing table inside.
 - **Use the return ticket fully.** Get off at Mirador de l'Alcalde on the way down, take photos and board again.

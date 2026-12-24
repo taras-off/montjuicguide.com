@@ -32,7 +32,7 @@ LANG_NAME = {'en': 'English', 'es': 'Español', 'de': 'Deutsch', 'it': 'Italiano
 TQ = '?partner=touringbee_limited-180893&amp;tq_campaign=montjuicguide'
 TQ_CABLE = 'https://www.tiqets.com/en/barcelona-attractions-c66342/tickets-for-montjuic-cable-car-p974032/' + TQ
 TQ_MIRO = 'https://www.tiqets.com/en/barcelona-attractions-c66342/tickets-for-fundacio-joan-miro-skip-the-line-p973973/' + TQ
-BKG_HOTELS = 'https://www.booking.com/searchresults.html?ss=Poble-sec+Barcelona&amp;aid=1437498&amp;label=montjuicguide'
+BKG_HOTELS = 'https://www.booking.com/district/es/barcelona/poblesec.html?aid=1437498&amp;label=montjuicguide'
 GOTHIC, GAUDI = '791418', '1191260'   # Bókun experiences; Gothic Quarter: EN ES FR DE IT PL RU, Gaudí: EN ES DE RU
 
 # ---------------------------------------------------------------- UI strings
@@ -164,6 +164,7 @@ def transform(body_md, lang, slug):
         if 'bokun.io' in url: return m.group(0)
         sponsored = any(k in url for k in ('tiqets.com', 'getyourguide.com', 'booking.com', 'headout.com'))
         url = localize_ota(url, lang)
+        if lang == 'ru': url = re.sub(r'^https://carcassonnetour\.com/$', 'https://carcassonnetour.com/ru/', url)
         rel = 'noopener sponsored' if sponsored else 'noopener'
         return f'<a href="{url}" target="_blank" rel="{rel}"'
     h = re.sub(r'<a href="(https?://[^"]+)"', ext, h)

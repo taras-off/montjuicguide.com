@@ -1,20 +1,20 @@
 ---
 slug: how-to-visit-montjuic
 seo_title: "How to Visit Montjuïc: Plans for 2, 4 and 8 Hours"
-meta: "How to visit Montjuïc without going round in circles: which side to start, plans for 2, 4 and 8 hours, where queues form and what to skip."
+meta: "How to visit Montjuïc without going round in circles: where to start, plans for 2, 4 and 8 hours, where queues form and what to skip."
 h1: "How to Visit Montjuïc: Order, Queues and Three Ready Plans"
 primary_keyword: "how to visit montjuic"
 ---
 
 # How to Visit Montjuïc: Order, Queues and Three Ready Plans
 
-**Quick answer:** Start at Plaça d'Espanya, climb to the Museu Nacional, go on to the castle and walk down past Mirador de l'Alcalde. Allow two hours for the highlights, four for the walk, eight with a museum. The easy way is bus 150 to the castle, then downhill. Our [audio guide](#audio) goes up.
+**Quick answer:** Start at Plaça d'Espanya, climb to the Museu Nacional, go on to the castle and walk down past Mirador de l'Alcalde. Allow two hours for the highlights, four for the walk, eight with a museum. For an easier day take bus 150 to the castle and walk down. Our [audio guide](#audio) goes up.
 
 One traveller took the cable car from the beach to the middle of the hill, went up to the castle and came down again. Only then did she discover that the garden she wanted was next to the station where she had begun.
 
 The hill is not big, but it has levels, and the sights sit on all of them. Once you know which level each one is on, the day plans itself.
 
-This page is for those who have decided to come and now want to know how to visit Montjuïc in a sensible order. You will get a picture of the hill, three plans with real times, the places where queues form and the things that you can leave out without regret. The remarks about waiting, heat and closed stairs come from travellers' own accounts. Hours and prices were checked in December 2026 on the websites of the [castle](https://ajuntament.barcelona.cat/castelldemontjuic/en/visit/planning-your-visit), the [Miró](https://www.fmirobcn.org/en/) and the [Museu Nacional](https://www.museunacional.cat/en).
+This page is for those who have decided to come and now want to know how to visit Montjuïc in a sensible order. You will get a picture of the hill, three plans with approximate times, the places where queues form and the things that you can leave out without regret. The remarks about waiting, heat and closed stairs come from travellers' own accounts. Hours and prices were checked in December 2026 on the websites of the [castle](https://ajuntament.barcelona.cat/castelldemontjuic/en/visit/planning-your-visit), the [Miró](https://www.fmirobcn.org/en/) and the [Museu Nacional](https://www.museunacional.cat/en).
 
 ---
 
@@ -35,7 +35,7 @@ The map shows places, not a route. For directions, open [Plaça d'Espanya to Mon
 
 ---
 
-## Plan for 2 hours: the views
+## Plan for 2 hours: the castle views
 
 | Time | What to do |
 |---|---|
@@ -47,13 +47,13 @@ The map shows places, not a route. For directions, open [Plaça d'Espanya to Mon
 | **1:35** | Down on foot to Mirador de l'Alcalde |
 | **2:00** | Bus 150 or the cable car down |
 
-You don't need any entry ticket for this. If you arrive in the evening, turn it round: the castle walls first, and the palace terrace at sunset.
+You don't need any entry ticket for this. The bus and the cable car are paid separately. If you arrive in the evening, do it the other way round: the castle walls first, and the palace terrace at sunset. With the audio guide, two hours will take you [as far as the Olympic Ring](/montjuic-self-guided-walking-tour/).
 
 ---
 
 ## Plan for 4–5 hours: the walk
 
-This is about the length of our audio walk with a visit to the castle at the end.
+An example of a day on foot, with the castle at the top. You can fit the audio guide into it: the walk with its stops takes about two and a half hours.
 
 | Time | What to do |
 |---|---|
@@ -66,7 +66,7 @@ This is about the length of our audio walk with a visit to the castle at the end
 | **13:15** | The ramparts, about an hour |
 | **14:15** | Walk down by Mirador de l'Alcalde |
 
-From June to September, start an hour earlier or begin at 16:00. The castle is open until 20:00 then.
+From June to September start at 8:30. You can also begin at 16:00, but then see the castle from outside: by this timetable you reach the walls at 19:45, and the last tickets are sold at 19:30.
 
 ---
 
@@ -74,16 +74,16 @@ From June to September, start an hour earlier or begin at 16:00. The castle is o
 
 | Time | What to do |
 |---|---|
-| **10:00** | The Miró at opening time, about an hour and a half |
+| **10:00** | One museum at opening time, about an hour and a half: the Miró or the Museu Nacional |
 | **11:45** | Cable car or bus to the castle |
 | **12:00** | The castle and its walls |
 | **13:15** | Down to the cactus garden at Miramar |
 | **14:15** | Lunch: a picnic in the gardens or a table in Poble-sec |
-| **16:00** | Poble Espanyol, or the Museu Nacional (until 18:00 in winter, 20:00 in summer) |
-| **18:30** | The palace terrace |
-| **20:00** | The fountain: from Thursday to Saturday in winter, later in summer |
+| **15:30** | The shady gardens and the Olympic esplanade, or Poble Espanyol instead |
+| **An hour before sunset** | The palace terrace |
+| **In the evening** | The fountain, if there is a show that day |
 
-One museum is enough for one day. You will want your legs for the castle.
+One museum is enough for one day. Save some energy for the castle. On Mondays both museums are usually closed, so start with the castle. The Museu Nacional closes at 15:00 on Sundays and public holidays. The fountain has its own [days and hours](/best-time-to-visit-montjuic/): in winter it plays at 20:00, two hours or more after sunset.
 
 ---
 
@@ -91,7 +91,7 @@ One museum is enough for one day. You will want your legs for the castle.
 
 | Place | When it is busy | What to do |
 |---|---|---|
-| **Port Cable Car** | Late morning, weekends, summer | Book online or be there for the first cabin |
+| **Port Cable Car** | Late morning, weekends, summer | Book online or arrive in time for the first departure |
 | **Montjuïc Cable Car** | The middle of the day | Buy online, or take bus 150 |
 | **Castle** | Free Sundays from 15:00 | Come ten minutes before or in the last hour and a half |
 | **Museu Nacional** | Free Saturdays from 15:00 | Reserve the free ticket online |
@@ -116,11 +116,11 @@ What not to skip: the terrace of the palace, Mirador de l'Alcalde and at least o
 | When | Closed |
 |---|---|
 | **Monday** | The Museu Nacional and the Miró, except on some holidays |
-| **Sunday after 15:00** | The Museu Nacional |
+| **Sundays and public holidays after 15:00** | The Museu Nacional |
 | **Weekdays** | The Joan Maragall gardens. Visitors report that they open only on weekend and holiday mornings |
-| **After 17:00 in winter** | The Historic Botanical Garden |
-| **After 18:00, November to February** | The castle and the Montjuïc Cable Car |
-| **25 December and 1 January** | The castle and the Museu Nacional |
+| **After 17:00, November to January** | The Historic Botanical Garden. The last entry is half an hour earlier |
+| **After 18:00, November to February** | The castle and the Montjuïc Cable Car. Last boarding by 17:45 |
+| **25 December and 1 January** | The castle, the Museu Nacional and both botanical gardens |
 
 Don't come for the last half hour either. One visitor reached the castle and the big Botanical Garden half an hour before closing time in July and turned back: it made no sense to pay for ten minutes.
 
@@ -170,7 +170,7 @@ Refill your bottle whenever you see a fountain. There is one by the entrance to 
 ## FAQ
 
 **How do you visit Montjuïc in one day?**
-Take one museum in the morning, the castle around midday, the gardens after lunch and the palace terrace and the fountain in the evening.
+Take one museum in the morning, the castle around midday, the gardens after lunch and the palace terrace before sunset. Add the fountain on a show night.
 
 **Where should I start?**
 At Plaça d'Espanya if you want the whole story, or at the castle by bus 150 if you prefer to walk downhill.
@@ -185,7 +185,7 @@ In the daytime it is a busy park. After dark, stay on the lit paths around the p
 Yes. Children like the cable car, the castle walls, the gardens and the giant slides in the sculpture garden of Poble Espanyol.
 
 **Can you visit Montjuïc with a pushchair?**
-Yes, with bus 150 between the levels. The gardens have steps, so choose the roads. The castle has a changing table.
+Yes, with bus 150 between the levels, or the Montjuïc Cable Car, which is adapted. The gardens have steps, so choose the roads. The castle has a changing table.
 
 ---
 

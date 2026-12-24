@@ -8,7 +8,7 @@ primary_keyword: "montjuic tour"
 
 # Montjuïc Tour: Guided or Self-Guided?
 
-**Quick answer:** Choose a guided Montjuïc tour if you like asking questions, want someone else to organise the day or need transport up the hill. Choose a self-guided walk for your own hours, long photo stops and a low price: our [audio guide](#audio) costs €9.99. For the castle alone, take its €4 tour on a free day.
+**Quick answer:** Choose a guided Montjuïc tour if you like asking questions, want someone else to organise the day or need transport up the hill. Choose a self-guided walk for your own hours, long photo stops and a low price: our [audio guide](#audio) costs €9.99. For the castle alone, take its own tour: €4 when entry is free, €16 on other days.
 
 We sell an audio guide, so you may guess our answer. It is not that simple. There are days when a live guide is the better choice, and we would rather tell you now than read about it later in a review.
 
@@ -43,8 +43,8 @@ This page is for people who are comparing tours and wonder what they get for the
 | **Photos and coffee** | When the group stops | Whenever you want |
 | **Weather** | You go on the booked day | You wait for the sun |
 | **Way up** | Often included, by bus or cable car | On foot, or you pay for the bus |
-| **Second visit** | You pay again | Free for a year |
-| **Price** | Per person | €9.99 |
+| **Second visit** | You pay again | No extra charge within a year |
+| **Price** | Per person | €9.99 per phone |
 
 The wind is not a joke. The castle terrace and the Olympic esplanade are open places, and a guide's voice does not carry far there unless the group uses headsets.
 
@@ -58,7 +58,7 @@ The wind is not a joke. The castle terrace and the Olympic esplanade are open pl
 - **You are a group of eight or more.** A private guide costs less per person then.
 - **You want to see the closed parts of the castle.** The castle has announced its own tours as a way into rooms that are normally shut, such as the [dungeons and the old cistern](https://ajuntament.barcelona.cat/castelldemontjuic/en/activitats/noticies/viu-montjuic-2022). Ask at the desk what is open that day.
 
-If that is you, compare [live tours in Barcelona on GetYourGuide](https://www.getyourguide.com/barcelona-l45/?partner_id=0M4BUCG&utm_medium=travel_agent) and read exactly which part of the hill they cover. Some "Montjuïc tours" are a cable car ride with a photo stop.
+If that is you, compare [guided tours of Montjuïc on GetYourGuide](https://www.getyourguide.com/s/?q=Montjuic+guided+tour&partner_id=0M4BUCG&utm_medium=travel_agent) and check three things: where they start, whether they include transport up the hill and whether they reach the castle. Some "Montjuïc tours" are a cable car ride with a photo stop.
 
 ---
 
@@ -102,18 +102,18 @@ We looked through travellers' accounts of the hill with one question: where woul
 
 | | Two adults with the audio guide | Two adults on a castle tour |
 |---|---|---|
-| **The guide** | One guide each: €19.98 | Included |
-| **Castle entry** | €24, or free on Sunday from 15:00 | Included |
-| **Total** | €43.98, or €19.98 on a free Sunday | €32, or €8 on a free day |
+| **The guide** | Two phones, €9.99 each: €19.98 | Included |
+| **Castle entry** | €24, or free on Sundays from 15:00 | Included |
+| **Total** | €43.98, or €19.98 on a free Sunday | €32, or €8 on the first Sunday of the month |
 | **What you hear about** | The whole hill, 23 stops | The castle only |
 
-The castle tour runs on weekends and public holidays: in English at 13:00, in Spanish at 15:30, in Catalan at 16:30. Prices are from the [castle's website](https://ajuntament.barcelona.cat/castelldemontjuic/en/visit/planning-your-visit), December 2026.
+The castle tour runs on weekends and public holidays: in English at 13:00, in Spanish at 15:30, in Catalan at 16:30. The €4 price applies when entry is free: to all three on the first Sunday of the month, and only to the Spanish and Catalan ones on other Sundays. Prices are from the [castle's website](https://ajuntament.barcelona.cat/castelldemontjuic/en/visit/planning-your-visit), December 2026.
 
 ---
 
 ## Can you combine the two?
 
-Yes, and for a full day it is a good plan. Walk up with the audio guide in the morning, when the hill is quiet, and join the guided tour of the castle at 13:00 on a Saturday or Sunday. You get the big picture from us and the fortress in detail from them.
+Yes, and for a full day it is a good plan. Walk up with the audio guide in the morning, when the hill is quiet, and join the guided tour of the castle in English at 13:00 on a Saturday or Sunday. You get the big picture from us and the fortress in detail from them.
 
 Another combination works for a longer stay: a live tour of the old town on the first day, when you have many questions about the city, and Montjuïc on your own on the third. Inside the Miró and the Museu Nacional, use what the museums offer. The Miró has a free app with commentary on its works.
 
@@ -147,10 +147,10 @@ Another combination works for a longer stay: a live tour of the old town on the 
 - **Ask about the way down.** Some tours end at the top and leave you there.
 - **Read the recent reviews, not the average.** Look for the size of the group.
 - **Check cancellation rules** if the forecast is bad. In strong wind the cable car stops.
-- **With an audio guide, download it at the hotel.** Don't rely on the street.
+- **With an audio guide, download it at the hotel.** Don't count on a good connection on the hill.
 - **For a tour of the art museum, ask about the lifts in the Oval Hall.** The upper gallery has the best view of the organ, and it is easy to miss.
 - **Bring headphones that let some sound in.** You will cross roads.
-- **For the castle tour, come fifteen minutes early.** You need to pass the ticket desk.
+- **For the castle tour, come fifteen minutes early.** Allow time for the ticket desk.
 
 ---
 
@@ -167,7 +167,7 @@ Another combination works for a longer stay: a live tour of the old town on the 
 ## FAQ
 
 **Is a guided tour of Montjuïc worth it?**
-Yes, if you want to ask questions or need transport. If you want freedom and views, a self-guided walk gives you more hill for less money.
+Yes, if you want to ask questions or need transport. If you want freedom and views, on a self-guided walk you see more of the hill and spend less.
 
 **Can you visit Montjuïc without a tour?**
 Yes. The hill is an open park. You buy tickets only for the castle, the cable cars and the museums.
@@ -176,10 +176,10 @@ Yes. The hill is an open park. You buy tickets only for the castle, the cable ca
 Guided walks usually take two to three hours. Our self-guided walk takes about two and a half hours, with one hour of audio.
 
 **Is there a guided tour of the castle?**
-Yes, on weekends and public holidays. With the entry ticket it costs €16. On free days you pay €4 for the tour only.
+Yes, on weekends and public holidays. With the entry ticket it costs €16. When entry is free you pay €4 for the tour only.
 
 **Does the audio guide work offline?**
-Yes. Once downloaded, the map, the GPS and the recordings need no internet.
+Yes. Once you have downloaded the tour, the map, GPS and recordings work offline.
 
 **Is the audio guide a ticket to the castle?**
 No. It tells you about the castle, but the entry is sold separately.

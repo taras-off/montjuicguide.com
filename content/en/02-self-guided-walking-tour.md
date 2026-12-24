@@ -8,7 +8,7 @@ primary_keyword: "montjuic self guided tour"
 
 # Montjuïc Self-Guided Walking Tour with an Audio Guide
 
-**Quick answer:** Our [Montjuïc self-guided walking tour](#audio) is an audio guide in an app. It starts at Plaça d'Espanya and ends at Montjuïc Castle: 23 stops, about an hour of recordings, and roughly two and a half hours with the walking. It costs €9.99, works offline and stays yours for a year. No entry ticket is needed for the walk itself.
+**Quick answer:** Our [Montjuïc self-guided walking tour](#audio) is an audio guide in an app. It starts at Plaça d'Espanya and ends at Montjuïc Castle: 23 stops, about an hour of recordings, and about two and a half hours of walking and stops. It costs €9.99, works offline and stays yours for a year. The walk needs no entry ticket.
 
 You can cross Montjuïc in an hour and see almost nothing. The hill does not explain itself. You pass four white columns standing on their own, a bronze runner by the road, a stone face with a wicked smile, and no sign tells you why they are there.
 
@@ -39,7 +39,7 @@ The texts were written by a professional historian. The map shows where you are,
 
 We won't print the full route here, because the order and the side turns are what you pay for. What we can tell you is where it begins, on the big square, and where it ends, under the walls of the fortress.
 
-Somewhere in between, in no particular order, you meet:
+Somewhere in between, in no particular order, are:
 
 - a theatre in a quarry;
 - a pavilion that became famous after it was demolished;
@@ -71,7 +71,7 @@ These notes come from people who filmed their own visits. They are not our custo
 |---|---|---|
 | **Montjuïc Castle entry** | €12 | Only if you want the ramparts. The walk ends outside |
 | **Montjuïc Cable Car** | €12 one way, €17.10 return online | No. You can walk or take bus 150 |
-| **Museu Nacional, Miró, Poble Espanyol** | €12, €17, €14.40 | No. The guide tells you about them from outside |
+| **Tickets for the Museu Nacional, the Miró and Poble Espanyol** | €12, €17, €14.40 | No. The guide tells you about them from outside |
 | **Transport to the start** | A metro ticket | Yes |
 | **Headphones** | – | Bring your own |
 
@@ -81,7 +81,8 @@ It is not a ticket, and nobody will be waiting for you at the square. If you wan
 
 | Place | Closed | Does it affect the walk? |
 |---|---|---|
-| **The hill and its viewpoints** | Never | You can start at any hour |
+| **Streets, squares and the palace terrace** | Never | You can start at any hour |
+| **Gardens and Mirador de l'Alcalde** | From dusk to the morning, 8:00 or 10:00 | You may have to go round some of them |
 | **Museu Nacional and the Miró** | Mondays, with a few exceptions | No, the stories are told from outside |
 | **Teatre Grec** | Around performances in summer | You see less of the stage |
 | **Castle** | After 18:00 from November to February, after 20:00 in other months | Only if you want to go in |
@@ -90,7 +91,7 @@ It is not a ticket, and nobody will be waiting for you at the square. If you wan
 
 ## How to start, step by step
 
-1. **Buy the guide** on this page. The order form asks for a date and a language. The date is only for the form: you can listen on any day for a year.
+1. **Buy the guide** on this page. The order form asks for a date and a language. Choose any date: you can listen on any day within a year of purchase.
 2. **Check your email.** The activation message arrives in 3–5 minutes.
 3. **Install the TouringBee app** on your iPhone or Android phone.
 4. **Download the tour on Wi-Fi**, at the hotel. After that it needs no mobile internet.
@@ -113,16 +114,16 @@ It goes uphill, but not all the time. The first climb, from the fountain to the 
 | **Gardens and the Teatre Grec** | Paths and steps | Plenty |
 | **Up to the castle** | A long steady slope | Some |
 
-The last slope is the one people talk about. The castle's website allows 20–25 minutes from the funicular station to the gate and warns that some parts are steep. If your legs have had enough, take bus 150 or the cable car for this piece and carry on listening at the top.
+The last slope is the one people talk about. The castle's website estimates 20–25 minutes from the funicular station to the gate and warns that some parts are steep. If your legs have had enough, take bus 150 or the cable car for this piece and carry on listening at the top.
 
-With a pushchair or a wheelchair, use bus 150 between the levels. The stops are close to the main sights, and you can still play the stories in the order that suits you.
+The walking route has stairs and steep parts, so not every stop can be reached with a pushchair or a wheelchair. Bus 150 connects the levels, the cable car to the castle is adapted, and you can play the stories in any order.
 
 ---
 
 ## Tips for a better walk
 
 - **Start by 9:30 or after 16:00** from May to September. The middle of the day is hot, and the esplanade has no shade.
-- **Go to the toilet at Las Arenas.** The shopping centre on the square is open and free. The next good chance is a museum.
+- **There are toilets at Las Arenas**, the shopping centre on the square. The next convenient ones are in a museum.
 - **Buy lunch before you climb.** The supermarket on the lower floor of Las Arenas sells ready-made salads with a fork inside.
 - **Look back on the stairs.** The first big view of the walk is behind you.
 - **Keep one earbud out near the roads.** The route crosses several, and they carry buses.
@@ -136,7 +137,7 @@ With a pushchair or a wheelchair, use bus 150 between the levels. The stops are 
 ## Common mistakes
 
 - **Downloading the tour on the street.** Do it on Wi-Fi the evening before.
-- **Thinking the audio length is the visit length.** One hour of stories becomes two and a half hours on your feet.
+- **Thinking the audio length is the visit length.** The recordings last about an hour, the walk with its stops about two and a half.
 - **Starting at the castle.** You can, but then every story about the climb arrives upside down.
 - **Expecting a ticket.** The guide does not open the castle gate.
 - **Going on a concert or match day without checking.** The Olympic area fills up, and some paths are closed off.
@@ -148,7 +149,7 @@ With a pushchair or a wheelchair, use bus 150 between the levels. The stops are 
 | You have | Do this |
 |---|---|
 | **1 hour** | The square, the fountain and the palace terrace. That is the first third of the walk |
-| **2 hours** | Add the Olympic area, then take bus 150 back down |
+| **2 hours** | Add the Olympic area, then take bus 150 back down. For castle views in two hours, see the [plans](/how-to-visit-montjuic/) |
 | **Half a day** | The whole walk and the outside of the castle |
 | **A full day** | The whole walk, the Miró in the middle and the fountain in the evening |
 
@@ -157,7 +158,7 @@ With a pushchair or a wheelchair, use bus 150 between the levels. The stops are 
 ## FAQ
 
 **Is there a self-guided tour of Montjuïc?**
-Yes. Ours is an audio guide with 23 stops and an offline GPS map. You walk alone, at any hour, for €9.99.
+Yes. Ours is an audio guide with 23 stops and an offline GPS map. You walk at your own pace, start when you like and pay €9.99.
 
 **How long does the Montjuïc walk take?**
 About two and a half hours with the stops, or half a day with the castle. The recordings alone last about an hour.
@@ -165,7 +166,7 @@ About two and a half hours with the stops, or half a day with the castle. The re
 **Do I need internet?**
 Only to download the tour. After that the map, the GPS and the audio work offline.
 
-**Does the audio guide include the castle or the cable car?**
+**Does the price include the castle or the cable car?**
 No. Both are sold separately. The walk ends outside the castle, and you decide on the spot.
 
 **What do I need to bring?**

@@ -38,3 +38,9 @@
 - Experience notes: travellers from "База знаний Монжуик" (notes on YouTube videos), never "our team".
 - Map in `how-to-visit-montjuic`: `<!--MAP-->` in the markdown, places in MAP_PLACES (OpenStreetMap coordinates), Leaflet 1.9.4 in public/lib, tiles load on tap. Places only, no route.
 - January 2027: delete the sentence with the 2026 Port Cable Car fares (tickets article, EN and RU).
+
+## External review, 24 Dec 2026
+- Applied (EN and RU): real-time plans, holiday hours, last boarding, garden gates, Mies and stadium facts, student concession at the Miró, castle tour prices by day, wheelchair access of the Montjuïc Cable Car, wording.
+- Checked at the source and kept: Port Cable Car €14.50/€23 from 1 Jan 2027 (telefericodebarcelona.com/es/horarios/), music added to the Magic Fountain in the 1980s (barcelona.cat).
+- Garden hours: Mirador de l'Alcalde 10:00–19:00 Nov–Mar, 10:00–21:00 Apr–Oct; cactus garden and Laribal 8:00–19:00 / 8:00–21:00; both botanical gardens 10:00 to 17:00–20:00, closed 1 Jan, 1 May, 24 Jun, 25 Dec.
+- Funicular (tmb.cat): until 20:00 to 28 Mar 2027, until 22:00 from 29 Mar to 24 Oct 2027.

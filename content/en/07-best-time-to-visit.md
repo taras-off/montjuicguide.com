@@ -12,7 +12,7 @@ primary_keyword: "best time to visit montjuic"
 
 Two people can come here on the same day and describe two different hills. One stood in a crowd on the palace steps in the July heat. The other stood alone at Mirador de l'Alcalde and watched the sun come up out of the sea.
 
-The park is always open, and only the buildings keep hours. That is why timing decides so much here.
+The roads and squares of the hill are always open. The buildings keep hours, and so do the gardens with gates. That is why timing decides so much here.
 
 This page helps you to pick the hour, the day of the week and the month, in that order of importance. It also covers the fountain, the free days, the festivals of 2027 and the things that close in winter. The hours come from official sites and were checked in December 2026. The notes on crowds are from people who described their own visits, so treat them as experience, not as statistics. If your dates are fixed, start with the hours: they matter more than the season.
 
@@ -22,14 +22,14 @@ This page helps you to pick the hour, the day of the week and the month, in that
 
 | Time | What it is like | Good for |
 |---|---|---|
-| **Sunrise** | Almost nobody. The sun rises from the sea | Mirador de l'Alcalde |
-| **8:00–10:00** | Quiet paths. Museums closed | The gardens, the first part of the walk |
+| **Sunrise** | Almost nobody. The sun rises from the sea | Views from the open roads. The gardens of Mirador de l'Alcalde open at 10:00 |
+| **8:00–10:00** | Quiet paths. Museums closed | The cactus garden and Laribal, open from 8:00 |
 | **10:00–12:00** | The castle and the museums open, groups arrive | The castle first |
 | **12:00–16:00** | The hottest and busiest part of the day | A museum, lunch |
 | **16:00 to sunset** | Softer light, fewer groups at the top | The castle, then the palace terrace |
 | **After dark** | Lights on the palace, crowds at the fountain | The show, the walk to the metro |
 
-The gardens behave differently from the monuments. In the cactus garden a morning visitor met no one at all, while the centre of the city was already full.
+The gardens behave differently from the monuments. The two botanical gardens open at 10:00 and close between 17:00 in midwinter and 20:00 in summer. In the cactus garden a morning visitor met no one at all, while the centre of the city was already full.
 
 ---
 
@@ -54,7 +54,7 @@ Approximate sunset times in Barcelona, in the middle of the month:
 | **May** | 21:05 | **November** | 17:30 |
 | **June** | 21:25 | **December** | 17:20 |
 
-From November to January the sun goes down before the castle closes, so you can watch it from the walls. From April to August the castle closes first.
+From November to January the sun goes down before the castle closes, so you can watch it from the walls. From April to August the castle closes before sunset.
 
 ---
 
@@ -66,7 +66,7 @@ From November to January the sun goes down before the castle closes, so you can 
 | **April–May** (as in 2026) | Thursday, Friday, Saturday | 21:00 and 21:30 |
 | **Summer** (June–September, as in 2026) | Wednesday to Sunday | 21:00 and 22:00 |
 
-*The winter times are from [Barcelona City Council](https://www.barcelona.cat/en/what-to-do-in-bcn/magic-fountain/magic-fountains-show-times), December 2026. The spring and summer times are last year's: the 2027 calendar had not been published.*
+*The winter times are from [Barcelona City Council](https://www.barcelona.cat/en/what-to-do-in-bcn/magic-fountain/magic-fountains-show-times), December 2026. The spring and summer times shown here are from 2026: the 2027 calendar had not been published. Until 9 January 2027 there is also a Christmas programme.*
 
 In December 2026 the city moved to five programmes a year, one for each season and one for Christmas. The show depends on the wind, the works and the water. During the drought the fountain was off for a long time, so look at the city's page on the day.
 
@@ -109,8 +109,8 @@ If you want both free places on one weekend, take the Museu Nacional on Saturday
 | You have | Come | Do |
 |---|---|---|
 | **One free morning** | At 9:00 | The cactus garden, then the castle at 10:00 |
-| **One free evening** | An hour before sunset | The palace terrace, then the fountain on show nights |
-| **One rainy afternoon** | At 15:00 | The Museu Nacional, free on Saturdays with a booking |
+| **One free evening** | An hour before sunset | The palace terrace. On show nights, dinner in Poble-sec and the fountain |
+| **One rainy afternoon** | At 15:00, not on Sunday | The Museu Nacional, free on Saturdays with a booking |
 
 ---
 
@@ -121,9 +121,9 @@ If you want both free places on one weekend, take the Museu Nacional on Saturday
 | **5 January** | The Three Kings parade in the city | Traffic around the centre |
 | **Easter, 26–29 March** | Holiday crowds | Book the cable cars |
 | **June and July** | Grec festival at the Teatre Grec | The theatre is closed to walkers before shows |
-| **July and August** | Open-air cinema | Check this year's place: it has moved between the castle and the seafront |
-| **Around 24 September** | La Mercè, the city's main festival | Fireworks with music by the fountain. Come early and expect a full metro |
-| **31 December** | New Year's Eve show by the fountain | Free, very crowded, drones and fireworks in recent years |
+| **July and August** | Open-air cinema | Check the venue for that year: it has moved between the castle and the seafront |
+| **Around 24 September** | La Mercè, the city's main festival | Fireworks with music by the fountain. Come early and expect crowded trains |
+| **31 December** | New Year's Eve show by the fountain, as in past years | Free, very crowded, drones and fireworks in recent years |
 
 La Mercè is also the time when the Albéniz Palace, normally closed, has let visitors in. People who went say you walk at the speed of the queue, and that it is worth it for the mirrors and the banquet hall.
 
@@ -135,15 +135,16 @@ Concerts at Palau Sant Jordi and events at the stadium change the hill for an ev
 
 | Date | What changes |
 |---|---|
-| **25 December** | Castle, Museu Nacional closed. Cable car 10:00–14:30 |
-| **1 January** | Castle, Museu Nacional closed. Cable car 10:00–14:30 |
-| **6 January** | Cable car 10:00–14:30 |
-| **1 May** | Museu Nacional closed |
+| **25 December** | Castle, Museu Nacional, botanical gardens and Port Cable Car closed. Montjuïc Cable Car 10:00–14:30 |
+| **1 January** | Castle, Museu Nacional and botanical gardens closed. Montjuïc Cable Car 10:00–14:30 |
+| **6 January** | Montjuïc Cable Car 10:00–14:30 |
+| **1 May** | Museu Nacional and botanical gardens closed |
+| **24 June** | Botanical gardens closed |
 | **Mondays** | Museu Nacional and Miró closed, except on some holidays |
 
-In 2027 the Miró opens on these Mondays: 4 January, 22 March, 17 May, 1 November, 6 and 27 December.
+The Miró is open on Monday 28 December 2026, and in 2027 on these Mondays: 4 January, 22 March, 17 May, 1 November, 6 and 27 December.
 
-The Museu Nacional is open until 18:00 from October to April and until 20:00 from May to September. The Miró is open until 19:00, and until 20:00 from May to October except on Sundays.
+The Museu Nacional is open until 18:00 from October to April and until 20:00 from May to September, but only until 15:00 on Sundays and public holidays. The Miró is open until 19:00, and until 20:00 from May to October except on Sundays.
 
 ---
 
@@ -159,12 +160,12 @@ The Museu Nacional is open until 18:00 from October to April and until 20:00 fro
 ## Practical tips
 
 - **Turn your plan round in summer.** Castle at 10:00, shade at noon, terrace in the evening.
-- **In winter start at 14:30.** You get the castle in warm light, the sunset, and the fountain after dinner.
+- **In winter start at 14:30.** You get the castle in warm light and the sunset. On show nights, add the fountain after dinner.
 - **On a free Sunday you don't have to be at the castle at 15:00.** From March to October it is open until 20:00.
 - **Take a jacket for the evening.** The stone steps are cold, even in May.
 - **Check the sports and concert calendar** for the Olympic venues.
 - **On La Mercè and New Year's Eve be there early.** Visitors describe the whole avenue full before the first note, and the metro packed after the last.
-- **For sunrise, take a taxi up.** Bus 150 and the funicular start later.
+- **For sunrise, take a taxi up.** Bus 150 and the funicular start later, and the gardens with gates are still closed.
 - **Book the free Saturday at the Museu Nacional a few days ahead.**
 - **If the first fountain show is too full, wait for the next one.** There is more than one in an evening.
 
@@ -186,7 +187,7 @@ The Museu Nacional is open until 18:00 from October to April and until 20:00 fro
 The first hour after 10:00 for the castle, and the last two hours before sunset for the terraces.
 
 **Is Montjuïc open at night?**
-The park is. The museums and the castle are closed, but the palace is lit and the area around the fountain is busy on show nights.
+The roads and the palace terrace are. The gardens with gates, the museums and the castle are closed, but the palace is lit and the area around the fountain is busy on show nights.
 
 **When is the Magic Fountain on?**
 From November to March on Thursday, Friday and Saturday from 20:00 to 21:00. In summer it has run from Wednesday to Sunday, starting at 21:00.
@@ -202,9 +203,9 @@ The palace steps, the cable car and the fountain are. Five minutes away from the
 
 ---
 
-## Choose the edge of the day
+## Go early or late
 
-If you remember one thing, let it be this: the best time to visit Montjuïc is when the others are having breakfast or dinner. The hill has no gate, so nobody can stop you from coming at 8:00.
+If you remember one thing, let it be this: the best time to visit Montjuïc is when the others are having breakfast or dinner. The roads have no gate, so nobody can stop you from coming at 8:00.
 
 At that hour there are no guides around, but there is one in your phone: [take the audio walk](#audio). Then plan the rest with our [ready-made days](/how-to-visit-montjuic/) and check the [prices](/montjuic-castle-tickets-opening-hours/).
 
