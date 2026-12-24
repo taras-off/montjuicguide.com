@@ -4,7 +4,7 @@
 - Bókun channel: montjuicguide.com, id 466339, UUID in `bokun_channel.txt` (created 23 Dec 2026).
 - Product: barcelonat3, Bókun experience 884618, 23 stops, €9.99. Start: Plaça d'Espanya, end: Montjuïc Castle. "2.5 hours" in the app data is the walk. The audio is about 1 hour (9,900 words of script at normal speed).
 - Guide languages (ID codes sheet, 23 Dec 2026): EN ES DE IT PL RU. No FR, no PT.
-- Status 23 Dec 2026: EN master and RU. ES, DE, IT and PL follow after the review of EN and RU. A language goes live when `content/<lang>/`, `UI/ALT/MENU_LABEL/GUIDE_NOTE[<lang>]` in ui_i18n.py and `legal/<lang>.json` exist. Non-English languages need `pc_hint`, `buy_toast` and `close`, because the Bókun form preselects English.
+- Status 24 Dec 2026: live in EN, ES, DE, IT, PL and RU. Non-English languages need `pc_hint`, `buy_toast` and `close`, because the Bókun window opens with English selected. ES uses "tú", DE "Sie", IT and PL the informal singular. ES, DE, IT and PL have had no native-speaker review yet.
 - Before publishing a localization: `python3 tools/check_l10n.py ru` (same H2, tables, links and numbers as EN).
 - Cross-sell opens the same Bókun window: Gothic Quarter 791418 (all site languages), Gaudí 1191260 (EN ES DE RU).
 - Partners: Tiqets (cable car p974032, Miró p973973, Poble Espanyol l71632), GetYourGuide l45, Booking (Poble-sec).

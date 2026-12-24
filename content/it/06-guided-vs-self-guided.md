@@ -8,7 +8,7 @@ primary_keyword: "visita guidata montjuic"
 
 # Tour di Montjuïc: visita guidata o da soli?
 
-**In breve:** scegli un tour di Montjuïc con guida se ti piace fare domande, vuoi che qualcun altro organizzi la giornata o ti serve un passaggio in salita. Vai da solo se vuoi i tuoi orari, soste lunghe per le foto e un prezzo basso: la nostra [audioguida](#audio) costa 9,99 €. Solo per il castello, prendi la sua visita: 4 € quando l'ingresso è gratis, 16 € negli altri giorni.
+**In breve:** scegli un tour di Montjuïc con guida se ti piace fare domande, vuoi che qualcun altro organizzi la giornata o ti serve un passaggio in salita. Vai da solo se vuoi orari tuoi, lunghe soste e un prezzo basso: la nostra [audioguida](#audio) costa 9,99 €. Per il solo castello c'è la sua visita: 4 € quando si entra gratis, altrimenti 16 €.
 
 Vendiamo un'audioguida, quindi la nostra risposta puoi immaginarla. Non è così semplice. In certi giorni una guida in carne e ossa è la scelta migliore, e preferiamo dirtelo adesso che leggerlo dopo in una recensione.
 
