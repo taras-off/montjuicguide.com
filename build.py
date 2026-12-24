@@ -127,11 +127,21 @@ MAP_PLACES = [
  (41.37090, 2.17221, 3, 'Port Cable Car (Miramar)', 'Портовая канатка (Мирамар)'), (41.36710, 2.17145, 3, 'Cactus garden', 'Сад кактусов'),
  (41.36668, 2.16946, 4, "Mirador de l'Alcalde", 'Мирадор-дель-Алькальде'), (41.36338, 2.16614, 4, 'Montjuïc Castle', 'Замок Монжуик')]
 MAP_T = {'en': ('Show the map of the hill', '14 places · the map loads from OpenStreetMap when you tap', ['The foot', 'The palace', 'The middle', 'The top'], 'Map of Montjuïc with the main places'),
-         'ru': ('Показать карту горы', '14 мест · карта загрузится с OpenStreetMap, когда вы нажмёте', ['Подножие', 'Дворец', 'Середина', 'Вершина'], 'Карта Монжуика с главными местами')}
+         'ru': ('Показать карту горы', '14 мест · карта загрузится с OpenStreetMap, когда вы нажмёте', ['Подножие', 'Дворец', 'Середина', 'Вершина'], 'Карта Монжуика с главными местами'),
+         'es': ('Mostrar el mapa de la montaña', '14 lugares · el mapa se carga desde OpenStreetMap cuando lo tocas', ['Al pie', 'El palacio', 'La zona media', 'La cima'], 'Mapa de Montjuic con los lugares principales'),
+         'de': ('Karte des Bergs anzeigen', '14 Orte · die Karte wird erst beim Antippen von OpenStreetMap geladen', ['Am Fuß', 'Der Palast', 'Die Mitte', 'Der Gipfel'], 'Karte des Montjuïc mit den wichtigsten Orten'),
+         'it': ('Mostra la mappa della collina', '14 luoghi · la mappa si carica da OpenStreetMap quando la tocchi', ['Ai piedi', 'Il palazzo', 'La fascia centrale', 'La cima'], 'Mappa del Montjuïc con i luoghi principali'),
+         'pl': ('Pokaż mapę wzgórza', '14 miejsc · mapa wczyta się z OpenStreetMap po dotknięciu', ['Podnóże', 'Pałac', 'Środek', 'Szczyt'], 'Mapa Montjuïc z najważniejszymi miejscami')}
+MAP_NAMES = {   # same order as MAP_PLACES
+ 'es': ['Plaza de España', 'Fuente Mágica', 'Pabellón Mies van der Rohe', 'Museu Nacional (MNAC)', 'Poble Espanyol', 'Jardín Botánico Histórico', 'Estadio Olímpico', 'Fundació Joan Miró', 'Teatre Grec', 'Funicular y teleférico de Montjuic', 'Teleférico del Puerto (Miramar)', 'Jardín de cactus', 'Mirador del Alcalde', 'Castillo de Montjuic'],
+ 'de': ["Plaça d'Espanya", 'Magischer Brunnen', 'Mies-van-der-Rohe-Pavillon', 'Museu Nacional (MNAC)', 'Poble Espanyol', 'Historischer Botanischer Garten', 'Olympiastadion', 'Fundació Joan Miró', 'Teatre Grec', 'Standseilbahn und Montjuïc-Seilbahn', 'Hafenseilbahn (Miramar)', 'Kakteengarten', "Mirador de l'Alcalde", 'Castell de Montjuïc'],
+ 'it': ["Plaça d'Espanya", 'Fontana Magica', 'Padiglione Mies van der Rohe', 'Museu Nacional (MNAC)', 'Poble Espanyol', 'Giardino botanico storico', 'Stadio Olimpico', 'Fundació Joan Miró', 'Teatre Grec', 'Funicolare e funivia del Montjuïc', 'Funivia del porto (Miramar)', 'Giardino dei cactus', "Mirador de l'Alcalde", 'Castello di Montjuïc'],
+ 'pl': ["Plaça d'Espanya", 'Magiczna Fontanna', 'Pawilon Miesa van der Rohe', 'Museu Nacional (MNAC)', 'Poble Espanyol', 'Historyczny Ogród Botaniczny', 'Stadion Olimpijski', 'Fundació Joan Miró', 'Teatre Grec', 'Funikular i kolejka na Montjuïc', 'Kolejka portowa (Miramar)', 'Ogród kaktusów', "Mirador de l'Alcalde", 'Zamek Montjuïc']}
 MAP_COL = ['#0b69b0', '#b3541e', '#2e7d4f', '#7a3e9d']
 def map_html(lang):
     btn, note, lv, aria = MAP_T[lang]
-    pts = json.dumps([[a, b, l, e if lang == 'en' else ru] for a, b, l, e, ru in MAP_PLACES], ensure_ascii=False)
+    nm = MAP_NAMES.get(lang)
+    pts = json.dumps([[a, b, l, nm[i] if nm else ru if lang == 'ru' else e] for i, (a, b, l, e, ru) in enumerate(MAP_PLACES)], ensure_ascii=False)
     leg = ''.join(f'<span><i style="background:{c}"></i>{html.escape(x)}</span>' for c, x in zip(MAP_COL, lv))
     return f'''<div class="mapbox"><div id="hillmap" role="region" aria-label="{aria}"><button type="button" class="btn" id="mapbtn">{btn}</button><span class="small">{note}</span></div><div class="maplegend">{leg}</div></div>
 <script>document.getElementById("mapbtn").addEventListener("click",function(){{var b=document.getElementById("hillmap"),P={pts},C={json.dumps(MAP_COL)};this.disabled=true;
@@ -164,7 +174,7 @@ def transform(body_md, lang, slug):
         if 'bokun.io' in url: return m.group(0)
         sponsored = any(k in url for k in ('tiqets.com', 'getyourguide.com', 'booking.com', 'headout.com'))
         url = localize_ota(url, lang)
-        if lang == 'ru': url = re.sub(r'^https://carcassonnetour\.com/$', 'https://carcassonnetour.com/ru/', url)
+        if lang != 'en': url = re.sub(r'^https://carcassonnetour\.com/$', f'https://carcassonnetour.com/{lang}/', url)
         rel = 'noopener sponsored' if sponsored else 'noopener'
         return f'<a href="{url}" target="_blank" rel="{rel}"'
     h = re.sub(r'<a href="(https?://[^"]+)"', ext, h)
